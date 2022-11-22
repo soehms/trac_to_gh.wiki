@@ -9,7 +9,7 @@
 ╘═╧══════╛
 ```
 
-[Developer's guide: Working on Tickets](https://8bf9d9738304b9bf1dee14ee639c934db15972a5--sagemath-tobias.netlify.app/developer/trac.html<!--working-on-tickets) explains the new GH Actions workflows that replace the Patchbot.
+[Developer's guide: Working on Tickets](https://8bf9d9738304b9bf1dee14ee639c934db15972a5--sagemath-tobias.netlify.app/developer/trac.html#working-on-tickets) explains the new GH Actions workflows that replace the Patchbot.
 
 [Developer's guide: Additional development and testing tools](https://8bf9d9738304b9bf1dee14ee639c934db15972a5--sagemath-tobias.netlify.app/developer/tools.html#additional-development-and-testing-tools) has more details.
 
@@ -198,4 +198,3 @@ This is not activated by default on the patchbot clients.
 ### git_rev_list
 
 The aim of this plugin is not clear.
--->

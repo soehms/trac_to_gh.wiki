@@ -18,7 +18,7 @@ for further collaborations).
 | Topic                            |Progress| Comments                      |
 |----------------------------------|--------|-------------------------------|
 | Basic enumerative combinatorics  | 75%    | 2007-08 by Mike               |
-| Decomposable objects / Species   | 75%    | <!--10662                        |
+| Decomposable objects / Species   | 75%    | [#10662](https://trac.sagemath.org/ticket/10662)                        |
 | Trees                            | 30%    |                               |
 | Posets                           |100%    |                               |
 | Words                            |100%    |                               |
@@ -424,7 +424,7 @@ for further collaborations).
   * Coercion system (NicolasThiery)
   * Categories for algebraic combinatorics (NicolasThiery)
   * Graph & Graphviz (Teresa Gomez Diaz)
-* December 2000: Birth of [MuPAD-Combinat](http://mupad-combinat.sf.net/)-->
+* December 2000: Birth of [MuPAD-Combinat](http://mupad-combinat.sf.net/)
 ---
 
 Attachments:

@@ -43,7 +43,7 @@ Therefore, for people who want to start a new software project and are looking f
 
 
 ## Sage's documentation
-As pointed out by Frank Sage lacks overview documentation. The Sage community is well aware of this, and works in this direction, in particular with the ongoing effort around thematic tutorials (<!--8470), but there is still much work to do!
+As pointed out by Frank Sage lacks overview documentation. The Sage community is well aware of this, and works in this direction, in particular with the ongoing effort around thematic tutorials ([#8470](https://trac.sagemath.org/ticket/8470)), but there is still much work to do!
 
 The feedback from Andrew, Frank, and Jean was most useful for improving the tutorial on implementing algebraic structures.
 
@@ -159,4 +159,3 @@ Further work from Nicolas includes:
 And last, but not least, we enjoyed the cooking talents of all the participants, with gratin de quenelles_, crèpes_, ratatouille confite_, tartiflette_, gratin de pâtes au vin_, lentils curry, yummy pizzas, lots of good cheese (and wine accordingly :-) ), and cakes, tarte tatin, sorbet au coulis fruit rouge. And a nice mirabelle. Andrew commented that he had never eaten so well in a conference :-)_
 
 This, together with good spirit from all, created a friendly, hard working, and cooperative atmosphere; this was far from trivial with most participants strongly involved in different, and potentially competing, projects, with quite different approaches in design and development strategies.
--->

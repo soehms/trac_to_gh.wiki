@@ -1,5 +1,5 @@
 
- When a comparison `obj1 rel obj2` (`rel` in `==,!=,<,>,<=,>=`) is requested Python / Sage delegates the query to member functions of the object(s). The symbolic ring is special in that to get a final answer it may be necessary to attempt a mathematical proof or simplification, which itself may even not be possible mathematically, let alone implementable. To still provide an answer the possible answers must be extended to three: `True/False/Unknown` (note <!--24345); and the computations to get the answer must be stacked with the fastest and most decisive procedures first.
+ When a comparison `obj1 rel obj2` (`rel` in `==,!=,<,>,<=,>=`) is requested Python / Sage delegates the query to member functions of the object(s). The symbolic ring is special in that to get a final answer it may be necessary to attempt a mathematical proof or simplification, which itself may even not be possible mathematically, let alone implementable. To still provide an answer the possible answers must be extended to three: `True/False/Unknown` (note [#24345](https://trac.sagemath.org/ticket/24345)); and the computations to get the answer must be stacked with the fastest and most decisive procedures first.
 
 On the other hand in many occasions users or Sage itself wants to know if an object is identical (without simplification) to the ring zero (`SR.zero()`) or any other object, which is the same as comparing the identity of `obj1-obj2` with `0`. There is a member of `Expression` namely `is_trivial_zero()` which does this and is very fast.
 
@@ -23,4 +23,3 @@ About 320 files under `src/sage` have doctests that, directly or indirectly, cal
  * [#24440](https://trac.sagemath.org/ticket/24440) - Infinite loop from proving an expression
  * [#24658](https://trac.sagemath.org/ticket/24658) - Don't call Maxima with no-variable symbolic relation tests
 
--->

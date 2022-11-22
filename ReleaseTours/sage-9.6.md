@@ -17,7 +17,7 @@ in this version.
 
 ### JupyterLab 3.3
 
-[JupyterLab](https://jupyter.org/), the latest web-based interactive development environment for notebooks, code, and data, is slated to replace the now-classic Jupyter notebook interface.  The version of JupyterLab in the Sage distribution has been upgraded to the major new version 3.3. <!--32069, [#33607](https://trac.sagemath.org/ticket/33607)
+[JupyterLab](https://jupyter.org/), the latest web-based interactive development environment for notebooks, code, and data, is slated to replace the now-classic Jupyter notebook interface.  The version of JupyterLab in the Sage distribution has been upgraded to the major new version 3.3. [#32069](https://trac.sagemath.org/ticket/32069), [#33607](https://trac.sagemath.org/ticket/33607)
 
 After `./sage -i jupyterlab_widgets`, you can run it using 
 ```
@@ -817,7 +817,7 @@ See [README.md](https://github.com/sagemath/sage/blob/9.6/README.md) in the sour
 
  * [Changelog for Sage 9.6](https://www.sagemath.org/changelogs/sage-9.6.txt)
 
--->
+
 ---
 
 Attachments:

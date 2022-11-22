@@ -10,7 +10,7 @@ It's all the tickets with sd32 in their keyword field (thus everything below). Y
 
 
 ### Super-duper High Priority: Startup time
-  * <!--8254 - needs_work
+  * [#8254](https://trac.sagemath.org/ticket/8254) - needs_work
   * [#11683](https://trac.sagemath.org/ticket/11683) - (in progress) speed up ell_curve_isogeny initialization
   * [#11040](https://trac.sagemath.org/ticket/11040) - needs_work
   * [#11043](https://trac.sagemath.org/ticket/11043) - needs_work
@@ -96,4 +96,3 @@ It's all the tickets with sd32 in their keyword field (thus everything below). Y
  * [#11712](https://trac.sagemath.org/ticket/11712) - positive_review Make it so typing `cython?` results in one seeing documentation for all pragma's for %cython mode and load/attach .pyx file
  * [#11574](https://trac.sagemath.org/ticket/11574) - positive_review update M4RI
  * [#11731](https://trac.sagemath.org/ticket/11731) - Transfer ring-specific functionality of factor() and roots() in polynomial_element.pyx to the correct ring files - See [#10635](https://trac.sagemath.org/ticket/10635)
--->

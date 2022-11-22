@@ -1,7 +1,7 @@
 
  Per [Wikipedia](https://en.wikipedia.org/wiki/Upstream_(software_development)), in software development, "upstream" refers to a direction toward the original authors or maintainers of software.
 
-See [Surveying the mathematical software landscape](https://trac.sagemath.org/wiki/WikiStart<!--Surveyingthemathematicalsoftwarelandscape)
+See [Surveying the mathematical software landscape](https://trac.sagemath.org/wiki/WikiStart#Surveyingthemathematicalsoftwarelandscape)
 
 
 ## Upstream projects
@@ -32,4 +32,3 @@ Here are some useful trac queries (final "e" omitted on purpose to also get fina
   * [summary contains packag](https://trac.sagemath.org/query?summary=~packag&desc=1&order=status)
   * [summary contains "upgrad" or "updat" or "packag"](https://trac.sagemath.org/query?summary=~upgrad&or&summary=~updat&or&summary=~packag&desc=1&order=status)
 
--->

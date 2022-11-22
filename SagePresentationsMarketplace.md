@@ -36,7 +36,7 @@
  - [Videos from Global Virtual SageDays 109, May 2020](https://researchseminars.org/seminar/SageDays109)
    - Matthias Köppe, [Tutorial for developers: Portability testing of the Sage distribution using Docker and the Sage distro-package database](https://youtu.be/slZTObAhOBM)
 
- - [Videos from SageMath/Macaulay 2 workshop at IMA, July 2019](https://www.ima.umn.edu/2018-2019/SW7.22-26.19<!--schedule)
+ - [Videos from SageMath/Macaulay 2 workshop at IMA, July 2019](https://www.ima.umn.edu/2018-2019/SW7.22-26.19#schedule)
    - Matthias Köppe, [Normalized Antics: Polyhedral Computation in an Irrational Age](https://www.ima.umn.edu/2018-2019/SW7.22-26.19/28129)
 
  - [Videos from Sage Days: Opening Workshop for a Year of Coding Sprints at IMA, August 2017](https://www.ima.umn.edu/2017-2018.2/W8.21-25.17#schedule)
@@ -74,4 +74,4 @@
 
 #### Interactive pages
 
- - [Functions and operations in Sage](https://paulmasson.github.io/sagemath-docs/) by Paul Masson-->
+ - [Functions and operations in Sage](https://paulmasson.github.io/sagemath-docs/) by Paul Masson

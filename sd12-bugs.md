@@ -1,7 +1,7 @@
 
  If you've tried a ticket and don't want to work on it anymore, drop it in here so other people know it's open.
 
- <!--2779, [#3083](https://trac.sagemath.org/ticket/3083), [#3517](https://trac.sagemath.org/ticket/3517), [#4643](https://trac.sagemath.org/ticket/4643), [#4663](https://trac.sagemath.org/ticket/4663), [#1773](https://trac.sagemath.org/ticket/1773) (easy if you know symbolics), [#3426](https://trac.sagemath.org/ticket/3426), [#3543](https://trac.sagemath.org/ticket/3543), [#2025](https://trac.sagemath.org/ticket/2025), [#2531](https://trac.sagemath.org/ticket/2531), [#3404](https://trac.sagemath.org/ticket/3404), [#1534](https://trac.sagemath.org/ticket/1534)
+ [#2779](https://trac.sagemath.org/ticket/2779), [#3083](https://trac.sagemath.org/ticket/3083), [#3517](https://trac.sagemath.org/ticket/3517), [#4643](https://trac.sagemath.org/ticket/4643), [#4663](https://trac.sagemath.org/ticket/4663), [#1773](https://trac.sagemath.org/ticket/1773) (easy if you know symbolics), [#3426](https://trac.sagemath.org/ticket/3426), [#3543](https://trac.sagemath.org/ticket/3543), [#2025](https://trac.sagemath.org/ticket/2025), [#2531](https://trac.sagemath.org/ticket/2531), [#3404](https://trac.sagemath.org/ticket/3404), [#1534](https://trac.sagemath.org/ticket/1534)
 
 
 
@@ -173,4 +173,4 @@ When a bug is invalid, copy it here.
 
  CWitty: [#2559](https://trac.sagemath.org/ticket/2559)
 
- Mike: [#4316](https://trac.sagemath.org/ticket/4316)-->
+ Mike: [#4316](https://trac.sagemath.org/ticket/4316)

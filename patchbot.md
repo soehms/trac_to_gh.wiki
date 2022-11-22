@@ -54,7 +54,7 @@ The color of the report page icon indicates the status of the ticket. See the re
 
 It is safer to run the patchbot in an unused sage install.
 
-[[span(style=background: <!--FFFF66,① Install the patchbot using *pip3 install --user git+https://github.com/sagemath/sage-patchbot.git*)]]
+[[span(style=background: #FFFF66,① Install the patchbot using *pip3 install --user git+https://github.com/sagemath/sage-patchbot.git*)]]
 
 or using PyPI:
 
@@ -274,4 +274,3 @@ Instead of the default platform, `ubuntu-focal-standard`, you can select any pla
 It will run for 6 hours, then exit. You can run multiple workflows simultaneously.
 
 See also [[#33253](https://trac.sagemath.org/ticket/33253)](https://trac.sagemath.org/ticket/33253).
--->

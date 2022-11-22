@@ -11,7 +11,7 @@ Current development cycle (2022)
 
 ### Submodules of tensor modules with prescribed symmetries
 
-The method `FiniteRankFreeModule.tensor_module` now accepts optional arguments `sym`, `antisym`; if given, a submodule of the tensor module spanned by the tensors with these prescribed symmetries is created. <!--30229
+The method `FiniteRankFreeModule.tensor_module` now accepts optional arguments `sym`, `antisym`; if given, a submodule of the tensor module spanned by the tensors with these prescribed symmetries is created. [#30229](https://trac.sagemath.org/ticket/30229)
 
 The new methods `symmetric_power` and `dual_symmetric_power` provide two important special cases. 
 
@@ -264,7 +264,7 @@ Sage 9.8 ships a copy of GCC 12.x with Apple Silicon support, so it can now be b
 
 ## Availability of Sage 9.8 and installation help
 
-The first development release, 9.8.beta0, was tagged on 2022-09-25. The current development release is 9.8.beta3, tagged on 2022-10-30.
+The first development release, 9.8.beta0, was tagged on 2022-09-25. The current development release is 9.8.beta4, tagged on 2022-11-21.
 
 
 ### Sources
@@ -278,4 +278,3 @@ The Sage source code is available in the [sage git repository](https://github.co
 
  * [Diff from 9.7](https://github.com/sagemath/sage/compare/9.7...develop#files_bucket)
 
--->

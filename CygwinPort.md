@@ -3,13 +3,13 @@
 
 * The number of users with 32-bit versions of Windows is declining.  While we have encountered students with older laptops running 32-bit versions of Windows 7, and would like to be able to support them, chances are in a few years that number will be almost zero, as 32-bit Windows 8 and up is almost unheard of (though also probably not non-existent).
 
-* Supporting Sage on 32-bit !Cygwin/Windows has greater technical challenges than the 64-bit version.  In particular, the more constrained address space for user-mode processes on 32-bit Windows (2GB by default--3GB with a special boot parameter) can be very limiting.  See in particular issue <!--22186.
+* Supporting Sage on 32-bit !Cygwin/Windows has greater technical challenges than the 64-bit version.  In particular, the more constrained address space for user-mode processes on 32-bit Windows (2GB by default--3GB with a special boot parameter) can be very limiting.  See in particular issue [#22186](https://trac.sagemath.org/ticket/22186).
 
 * Current development of Cygwin is focused primarily on the 64-bit version.  While the 32-bit version of Cygwin is still supported, it is not supported _as well_ and most new development targets the 64-bit version.
 
 For the full list of open issues specific to 32-bit Cygwin see the [cygwin32 keyword](https://trac.sagemath.org/query?status=needs_info&status=needs_review&status=needs_work&status=new&status=positive_review&keywords=~cygwin32&component=porting%3A+Cygwin&col=id&col=summary&col=component&col=status&col=type&col=priority&col=milestone&order=priority).
 
-*All active work on Cygwin support* is on the 64-bit version which is tracked at [wiki:Cygwin64Port].
+*All active work on Cygwin support* is on the 64-bit version which is tracked at [Cygwin64Port](./Cygwin64Port.md).
 
 ----
 
@@ -21,7 +21,7 @@ As of Sage 5.9.beta4, Sage should build "out of the box" with a Cygwin that has 
  * That we need liblapack-devel and lapack
 We no longer need `SAGE_PORT=yes`, as of this release!
 
-See  [wiki:Cygwin64Port] for the Cygwin64 port and for **current info** on the Cygwin port status.
+See  [Cygwin64Port](./Cygwin64Port.md) for the Cygwin64 port and for **current info** on the Cygwin port status.
 **All further testing/progress will be posted on that page!!
 
  * Below are the list of prerequisites, bug fixes/upgrades needed for Cygwin to build, and doctest tickets for Cygwin
@@ -539,4 +539,4 @@ build/temp.cygwin-1.7.17-i686-2.7/sage/libs/gap/util.o: In function `__pyx_f_4sa
 * Still had to set SAGE_PORT because of broken [#14406](https://trac.sagemath.org/ticket/14406), should be fixed in [#14447](https://trac.sagemath.org/ticket/14447).
 * All of Sage built fine without rebasing until building the doc!
 * Rebased and the doc built fine.
-* Testing seems ok (whether I use "./sage -tp" or "make ptest").-->
+* Testing seems ok (whether I use "./sage -tp" or "make ptest").

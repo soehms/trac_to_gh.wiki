@@ -14,7 +14,7 @@ optimizations.
 
 - Quickref card: sage.categories?
 - [Primer](http://www.sagemath.org/doc/reference/categories/sage/categories/primer.html): sage.categories.primer?
-- [Technical background](http://www.sagemath.org/doc/reference/categories/sage/categories/category.html<!--sage.categories.category.Category): Category?
+- [Technical background](http://www.sagemath.org/doc/reference/categories/sage/categories/category.html#sage.categories.category.Category): Category?
 - [Tutorial: How to implement new algebraic structures in Sage](http://www.sagemath.org/doc/thematic_tutorials/coercion_and_categories.html)
 
 Design discussions:
@@ -253,7 +253,7 @@ sage.categories.examples.semigroups_cython for further experiments.
   See [#7921](https://trac.sagemath.org/ticket/7921)
 
 - [#15303](https://trac.sagemath.org/ticket/15303) Coercion discovery fails to be transitive
--->
+
 ---
 
 Attachments:

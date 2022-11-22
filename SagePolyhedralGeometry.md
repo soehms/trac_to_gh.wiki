@@ -30,7 +30,7 @@ Here are some practical search lists of tickets:
 
 There are already a few meta-tickets related to this topic:
 
- * <!--22420: Polyhedron: new features and known bugs
+ * [#22420](https://trac.sagemath.org/ticket/22420): Polyhedron: new features and known bugs
  * [#20875](https://trac.sagemath.org/ticket/20875): Polytopes, lattice (integer) point counting / enumeration, and their applications
  * [#20302](https://trac.sagemath.org/ticket/20302): Improvements to MixedIntegerLinearProgram, its backends, and InteractiveLinearProgram
  * [#20877](https://trac.sagemath.org/ticket/20877): Piecewise functions, polyhedral complexes, piecewise functions of several variables, periodic piecewise functions
@@ -479,4 +479,4 @@ New methods for Polyhedron:
    * [#22500](https://trac.sagemath.org/ticket/22500): Add .is_combinatorially_isomorphic() method to polyhedra
 
 New methods for SimplicialComplexes:
-   * [#22466](https://trac.sagemath.org/ticket/22466): Implement star and stellar subdivision of a face of simplicial complex-->
+   * [#22466](https://trac.sagemath.org/ticket/22466): Implement star and stellar subdivision of a face of simplicial complex

@@ -13,7 +13,7 @@ Here is an overview of some of the main changes in this version.
 
 Sage comes with comprehensive documentation in HTML and PDF formats.
 
-In Sage 9.7, the [HTML documentation](https://doc.sagemath.org/html/en/reference/index.html) has been updated to use the Furo theme, which uses a responsive design and offers a choice between dark mode, light mode, and a high-contrast mode. <!--33601, [#33833](https://trac.sagemath.org/ticket/33833), [#34092](https://trac.sagemath.org/ticket/34092), [#34252](https://trac.sagemath.org/ticket/34252), [#34262](https://trac.sagemath.org/ticket/34262), [#34265](https://trac.sagemath.org/ticket/34265), [#34267](https://trac.sagemath.org/ticket/34267), [#34450](https://trac.sagemath.org/ticket/34450)
+In Sage 9.7, the [HTML documentation](https://doc.sagemath.org/html/en/reference/index.html) has been updated to use the Furo theme, which uses a responsive design and offers a choice between dark mode, light mode, and a high-contrast mode. [#33601](https://trac.sagemath.org/ticket/33601), [#33833](https://trac.sagemath.org/ticket/33833), [#34092](https://trac.sagemath.org/ticket/34092), [#34252](https://trac.sagemath.org/ticket/34252), [#34262](https://trac.sagemath.org/ticket/34262), [#34265](https://trac.sagemath.org/ticket/34265), [#34267](https://trac.sagemath.org/ticket/34267), [#34450](https://trac.sagemath.org/ticket/34450)
 
 == Basic arithmetic
 
@@ -366,4 +366,3 @@ Visit [sage-support](https://groups.google.com/forum/#!forum/sage-support) for i
 
  * [Changelog for Sage 9.7](https://www.sagemath.org/changelogs/sage-9.7.txt)
 
--->

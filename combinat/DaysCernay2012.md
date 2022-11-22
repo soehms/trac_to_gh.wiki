@@ -10,7 +10,7 @@
 
 ### Indexed Expressions
 
- * <!--11576
+ * [#11576](https://trac.sagemath.org/ticket/11576)
 
 
 ### Basic combinatorial objects
@@ -22,4 +22,4 @@
 ### Other Tickets
 
  * [#11257](https://trac.sagemath.org/ticket/11257) Avoid a coercion when computing an element to the power of 0 (Need Review!!!)
- * [#12460](https://trac.sagemath.org/ticket/12460) Multivariate polynomials as a module on symmetric functions (New Enhancement) -->
+ * [#12460](https://trac.sagemath.org/ticket/12460) Multivariate polynomials as a module on symmetric functions (New Enhancement) 

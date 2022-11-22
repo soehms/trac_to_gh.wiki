@@ -92,7 +92,7 @@ or distribution-agnostic, or even OS-agnostic.
 See https://repology.org/project/sagemath/versions for an overview of package versions.
 
   * general SageMath packaging mailing list:
-    [[https://groups.google.com/forum/<!--!forum/sage-packaging|sage-packaging]]
+    [[https://groups.google.com/forum/#!forum/sage-packaging|sage-packaging]]
 
 
 ## Arch-linux
@@ -244,4 +244,3 @@ As of 2022-08 (Sage 9.6/9.7) in search of maintainers.
 # Discussion
 
   * Sage Days 77: https://wiki.sagemath.org/days77
--->

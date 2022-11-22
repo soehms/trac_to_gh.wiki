@@ -1,5 +1,5 @@
 
-### Absolute dependencies on pexpect-maxima (<!--17753)
+### Absolute dependencies on pexpect-maxima ([#17753](https://trac.sagemath.org/ticket/17753))
 
  * _`calculus/desolvers.py`_: `desolve_*()`
  * _`combinat/combinat.py`_: `euler_number()` ([#17770](https://trac.sagemath.org/ticket/17770) and [#20763](https://trac.sagemath.org/ticket/20763))
@@ -32,4 +32,3 @@
  * _`schemes/projective/projective_morphism.py`_: SchemeMorphism_polynomial_projective_space.dynatomic_polynomial()
  * _`symbolic/expression.pyx`_: Expression._maxima_(), taylor(), combine() ([#21034](https://trac.sagemath.org/ticket/21034)), partial_fraction() ([#25645](https://trac.sagemath.org/ticket/25645)), simplify_hypergeometric(), simplify_factorial(), canonicalize_radical()
  * _`symbolic/relation.py`_: test_relation_maxima(), solve(), solve_ineq_univar(), solve_ineq_fourier()
--->

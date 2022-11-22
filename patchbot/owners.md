@@ -58,7 +58,6 @@ run `HOSTNAME=something_else` before launching it.
 
 Patchbot owners are encouraged to associate their real name to their
 Sage Trac username in the list of Sage developers present on the
-[main page of the Sage Trac server](https://trac.sagemath.org/<!--AccountNamesMappedtoRealNames). That list is a good
+[main page of the Sage Trac server](https://trac.sagemath.org/#AccountNamesMappedtoRealNames). That list is a good
 place to add a link to their homepage which ideally will contain some
 way to contact them (e.g. email address) should the need arise.
--->

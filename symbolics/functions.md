@@ -9,7 +9,7 @@ Sage is missing symbolic definitions for many special functions that we are capa
    * Conjugate (`_conjugate_`)
    * Imaginary and real part methods (`_{imag,real}_part_`)  
  * Returning None in `_eval_` leaves the function symbolic with the given input.
- * See [sage.functions.other.Function_gamma_inc](http://git.sagemath.org/sage.git/tree/src/sage/functions/other.py<!--n856) or [sage.functions.trig.Function_cot](http://git.sagemath.org/sage.git/tree/src/sage/functions/trig.py#n330) for examples.
+ * See [sage.functions.other.Function_gamma_inc](http://git.sagemath.org/sage.git/tree/src/sage/functions/other.py#n856) or [sage.functions.trig.Function_cot](http://git.sagemath.org/sage.git/tree/src/sage/functions/trig.py#n330) for examples.
  * regarding the maxima(_lib) interfaces see also http://trac.sagemath.org/ticket/16671#comment:6
  * ticket [#17130](https://trac.sagemath.org/ticket/17130) added code that makes `_eval_` and `_evalf_` much simpler, see [#12455](https://trac.sagemath.org/ticket/12455) or [#17151](https://trac.sagemath.org/ticket/17151) for example
 
@@ -250,4 +250,4 @@ gauss_b
 kummer_m
 kummer_u 
 ```
- * These are some specific functions defined in Maxima's `contrib_ode` package, some of which we may have.  Some hypergeometric function returned by certain ODE solvers in Maxima and which mpmath can evaluate are out there too (maybe same ones?). See [#2516](https://trac.sagemath.org/ticket/2516), for instance.-->
+ * These are some specific functions defined in Maxima's `contrib_ode` package, some of which we may have.  Some hypergeometric function returned by certain ODE solvers in Maxima and which mpmath can evaluate are out there too (maybe same ones?). See [#2516](https://trac.sagemath.org/ticket/2516), for instance.
