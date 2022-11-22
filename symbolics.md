@@ -3,10 +3,10 @@
 
 
 ## Other Symbolic pages
- * [Symbolic functions](./symbolics/functions)
+ * [Symbolic functions](symbolics/functions)
  * [wiki page](http://wiki.sagemath.org/symbolics) to coordinate work on new symbolics functionality.
- * [symbolics/maxima](./symbolics/maxima) dependencies on maxima
- * [symbolics/nonzero](./symbolics/nonzero) solving the zero comparison problem
+ * [symbolics/maxima](symbolics/maxima) dependencies on maxima
+ * [symbolics/nonzero](symbolics/nonzero) solving the zero comparison problem
  * [Pynac](http://pynac.org) bugs are tracked in [the github issue tracker](https://github.com/pynac/pynac/issues).
  * [symbolics/switch_todo](http://wiki.sagemath.org/symbolics/switch_todo) old TODO list for symbolics backend switch to pynac
 
