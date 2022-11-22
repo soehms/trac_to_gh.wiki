@@ -2,9 +2,9 @@
  [Main workshop page.](http://wiki.sagemath.org/combinat/SageCombinatDaysCernay2012)
 
 
-[query:?status=needs_review&group=component&order=priority&col=id&col=summary&col=status&col=type&col=priority&col=milestone&col=component&keywords=~Cernay2012&row=description Tickets needing review]
+[Tickets needing review](http://trac.sagemath.org/query?status=needs_review&group=component&order=priority&col=id&col=summary&col=status&col=type&col=priority&col=milestone&col=component&keywords=~Cernay2012&row=description)
 
-[query:?group=component&order=priority&col=id&col=summary&col=status&col=type&col=priority&col=milestone&col=component&keywords=~Cernay2012&row=description All tickets with tag Cernay2012]
+[All tickets with tag Cernay2012](http://trac.sagemath.org/query?group=component&order=priority&col=id&col=summary&col=status&col=type&col=priority&col=milestone&col=component&keywords=~Cernay2012&row=description)
 
 
 
