@@ -1,9 +1,9 @@
 
- The patchbot pulls and applies git branches from Trac and can be found at https://patchbot.sagemath.org or from links on the individual Trac tickets (round badges in the ticket box). It also runs some [[patchbot/plugins]].
+ The patchbot pulls and applies git branches from Trac and can be found at https://patchbot.sagemath.org or from links on the individual Trac tickets (round badges in the ticket box). It also runs some [patchbot/plugins](plugins).
 
 You can help by running your own patchbot. See below for instructions about installation and usage.
 
-See a list of some patchbot names and their owners at [[patchbot/owners]].
+See a list of some patchbot names and their owners at [patchbot/owners](owners).
 
 This is still very much a work in progress. The latest version of the code lives at http://github.com/sagemath/sage-patchbot.
 
@@ -54,20 +54,20 @@ The color of the report page icon indicates the status of the ticket. See the re
 
 It is safer to run the patchbot in an unused sage install.
 
-[[span(style=background: #FFFF66,① Install the patchbot using *pip3 install --user git+https://github.com/sagemath/sage-patchbot.git*)]]
+[This is Trac macro span caried over by migration](https://trac.sagemath.org/wiki/WikiMacros#span-macro) called with arguments (style=background:
 
 or using PyPI:
 
-[[span(style=background:#FFFF66,① Install the patchbot using *pip3 install --user sage-patchbot*)]]
+[This is Trac macro span caried over by migration](https://trac.sagemath.org/wiki/WikiMacros#span-macro) called with arguments (style=background:
 
 
 Dependencies: shell commands *git*; *tar*; *wget*
 
 *pyflakes* and *pycodestyle* will be installed by pip if not already installed.
 
-[[span(style=background:[#98](https://trac.sagemath.org/ticket/98)FF98,Please set the --owner option if you run a patchbot. It is useful to know whom to contact.)]]
+[This is Trac macro span caried over by migration](https://trac.sagemath.org/wiki/WikiMacros#span-macro) called with arguments (style=background:
 
-You can instead register [[patchbot/owners|here]].
+You can instead register [here](owners).
 
 
 ## Installing optional packages
@@ -90,7 +90,7 @@ Before running the patchbot make sure that the following two commands produce no
     ./sage -t --all --long
 ```
 
-[[span(style=background:#FFFF66,② Run the patchbot using *python3 -m sage_patchbot.patchbot --sage-root HERE_PATH --owner HERE_NAME*)]]
+[This is Trac macro span caried over by migration](https://trac.sagemath.org/wiki/WikiMacros#span-macro) called with arguments (style=background:
 
 The patchbot should be run with *pip3* and *python3*. The version of Python must be at least 3.7.
 

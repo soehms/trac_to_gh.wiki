@@ -2,7 +2,7 @@
 
 Please mark which services still need to find a new home, with the system requirements and the deadline.
 
-[[PageOutline]]
+[This is Trac macro PageOutline caried over by migration](https://trac.sagemath.org/wiki/WikiMacros#PageOutline-macro)
 
 
 # Current services
@@ -101,7 +101,7 @@ Please mark which services still need to find a new home, with the system requir
 ## patchbot.sagemath.org
   * purpose: distribute and gathers automatic ticket testing on volunteer's machines
   * hosted at: [IRMA](https://irma.math.unistra.fr/), [Université de Strasbourg](http://www.unistra.fr)
-  * technology used: ubuntu, nginx, uwsgi, flask, mongodb, see [[patchbot]] for more details
+  * technology used: ubuntu, nginx, uwsgi, flask, mongodb, see [patchbot](patchbot) for more details
   * application source code: https://github.com/sagemath/sage-patchbot
   * resources needed: Minimal CPU, RAM. ~50GB disk.
   * admin: chapoton, tmonteil

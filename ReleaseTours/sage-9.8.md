@@ -1,4 +1,4 @@
-[[PageOutline]]
+[This is Trac macro PageOutline caried over by migration](https://trac.sagemath.org/wiki/WikiMacros#PageOutline-macro)
 
 
 # Sage 9.8 Release Tour

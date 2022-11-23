@@ -4,7 +4,7 @@
 
 ## Tickets to Work On
 
-*[report:75 Tickets needing review] ([[TicketQuery(status=needs_review,format=count)]])* -- most recent first
+*[report:75 Tickets needing review] ([This is Trac macro TicketQuery caried over by migration](https://trac.sagemath.org/wiki/WikiMacros#TicketQuery-macro) called with arguments (status=needs_review,format=count))* -- most recent first
 
 *[report:92 Active tickets]* -- see which tickets people are currently working on
 
@@ -12,9 +12,9 @@
 
 *[report:63 New tickets]* or only *[report:74 New bugs]*
 
-*[report:38 Open Beginner Tickets] ([[TicketQuery(status=new|needs_work|needs_review|needs_info,keywords~=beginner,format=count)]])* -- these are tickets that have been explicitly marked as easier for beginners.
+*[report:38 Open Beginner Tickets] ([This is Trac macro TicketQuery caried over by migration](https://trac.sagemath.org/wiki/WikiMacros#TicketQuery-macro) called with arguments (status=new)* -- these are tickets that have been explicitly marked as easier for beginners.
 
-*[report:79 Mathematically Wrong Answers] ([[TicketQuery(status=new|needs_work|needs_review|needs_info,type=defect,stopgaps!=,format=count)]])* -- Tickets that silently produce incorrect results
+*[report:79 Mathematically Wrong Answers] ([This is Trac macro TicketQuery caried over by migration](https://trac.sagemath.org/wiki/WikiMacros#TicketQuery-macro) called with arguments (status=new)* -- Tickets that silently produce incorrect results
 
 *[report:58 Old tickets]* -- active tickets sorted by modification time, oldest first; many older tickets are likely no longer valid
 
@@ -33,7 +33,7 @@
 | [report:34 by component] | [report:51 by time] |
 | Active tickets I authored | \
 | [report:60 by component] | [report:59 by time] |
-| Active tickets I reported ([[TicketQuery(status=new|needs_work|needs_review|needs_info|positive_review,reporter=$USER,format=count)]] tickets) | \
+| Active tickets I reported ([This is Trac macro TicketQuery caried over by migration](https://trac.sagemath.org/wiki/WikiMacros#TicketQuery-macro) called with arguments (status=new tickets) | \
 | [report:53 by component] | [report:52 by time] | [report:9 by priority] |
 | My tickets needing work | \
 | [report:37 by component] | [report:57 by time] |
@@ -52,31 +52,31 @@
 
 == Bugs == 
 
-|Active bugs ([[TicketQuery(status=new|needs_work|needs_review|needs_info|positive_review,type=defect,format=count)]] tickets) | \
-|-------------------------------------|----------|------------|----------|---------------,-----------,-------------------------|--
+|Active bugs ([This is Trac macro TicketQuery caried over by migration](https://trac.sagemath.org/wiki/WikiMacros#TicketQuery-macro) called with arguments (status=new tickets) | \
+|----------------------------------------------------------------------------:--------------------------------------------------------------------------------------------------|--
 | [report:64 by component] | [report:69 by priority]  |
-|Need work ([[TicketQuery(status=needs_work,type=defect,format=count)]] tickets) | \
+|Need work ([This is Trac macro TicketQuery caried over by migration](https://trac.sagemath.org/wiki/WikiMacros#TicketQuery-macro) called with arguments (status=needs_work,type=defect,format=count) tickets) | \
 | [report:65 by component] | [report:70 by priority] |
-|Need review ([[TicketQuery(status=needs_review,type=defect,format=count)]] tickets) | \
+|Need review ([This is Trac macro TicketQuery caried over by migration](https://trac.sagemath.org/wiki/WikiMacros#TicketQuery-macro) called with arguments (status=needs_review,type=defect,format=count) tickets) | \
 | [report:66 by component] | [report:71 by priority] |
-|Positive review ([[TicketQuery(status=positive_review,type=defect,format=count)]] tickets) | \
+|Positive review ([This is Trac macro TicketQuery caried over by migration](https://trac.sagemath.org/wiki/WikiMacros#TicketQuery-macro) called with arguments (status=positive_review,type=defect,format=count) tickets) | \
 | [report:68 by component] | [report:72 by priority] |
-|All, including closed ([[TicketQuery(type=defect,format=count)]] tickets) | \
+|All, including closed ([This is Trac macro TicketQuery caried over by migration](https://trac.sagemath.org/wiki/WikiMacros#TicketQuery-macro) called with arguments (type=defect,format=count) tickets) | \
 | [report:67 by component] | [report:73 by priority]  |
 
 
 ## All Tickets
 
-|Active tickets ([[TicketQuery(status=new|needs_work|needs_review|needs_info|positive_review,format=count)]] tickets) | \
-|----------------------------------------|----------|------------|----------|---------------,-------------------------|--
+|Active tickets ([This is Trac macro TicketQuery caried over by migration](https://trac.sagemath.org/wiki/WikiMacros#TicketQuery-macro) called with arguments (status=new tickets) | \
+|-------------------------------------------------------------------------------:--------------------------------------------------------------------------------------------------|--
 | [report:17 by component] | [report:92 by time] | [report:3 by milestone]  |                         |
-|Need work ([[TicketQuery(status=needs_work,format=count)]] tickets) | \
+|Need work ([This is Trac macro TicketQuery caried over by migration](https://trac.sagemath.org/wiki/WikiMacros#TicketQuery-macro) called with arguments (status=needs_work,format=count) tickets) | \
 | [report:48 by component] |                     | [report:49 by milestone] |                         |
-|Need review ([[TicketQuery(status=needs_review,format=count)]] tickets) | \
+|Need review ([This is Trac macro TicketQuery caried over by migration](https://trac.sagemath.org/wiki/WikiMacros#TicketQuery-macro) called with arguments (status=needs_review,format=count) tickets) | \
 | [report:30 by component] | [report:75 by time] | [report:10 by milestone] |                         |
-|Positive review ([[TicketQuery(status=positive_review,format=count)]] tickets) | \
+|Positive review ([This is Trac macro TicketQuery caried over by migration](https://trac.sagemath.org/wiki/WikiMacros#TicketQuery-macro) called with arguments (status=positive_review,format=count) tickets) | \
 | [report:32 by component] |                     | [report:40 by milestone] | [report:11 by priority] |
-|All, including closed ([[TicketQuery(format=count)]] tickets) | \
+|All, including closed ([This is Trac macro TicketQuery caried over by migration](https://trac.sagemath.org/wiki/WikiMacros#TicketQuery-macro) called with arguments (format=count) tickets) | \
 | [report:50 by component] |                     | [report:6 by milestone]  |                         |
 
 
@@ -104,4 +104,4 @@
 
 While only trac admins are able to create new reports, any user can make a *[custom query](http://trac.sagemath.org/sage_trac/query)* and link to it from this page.  If you make something you think will be useful to others, share it here!
 
-If there's a report that you can't make with the custom query functionality, talk to a trac admin or e-mail sage-devel`@`googlegroups.com.  The database schema is [[DBSchema | here]] if you want to know what kinds of reports are possible.
+If there's a report that you can't make with the custom query functionality, talk to a trac admin or e-mail sage-devel`@`googlegroups.com.  The database schema is [This is Trac macro DBSchema caried over by migration](https://trac.sagemath.org/wiki/WikiMacros#DBSchema-macro) if you want to know what kinds of reports are possible.

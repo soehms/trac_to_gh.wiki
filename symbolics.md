@@ -1,5 +1,5 @@
 
- [[PageOutline]]
+ [This is Trac macro PageOutline caried over by migration](https://trac.sagemath.org/wiki/WikiMacros#PageOutline-macro)
 
 
 ## Other Symbolic pages
@@ -464,7 +464,7 @@
  * [#20456](https://trac.sagemath.org/ticket/20456) - assume(x>0) sets integer flag
  * [#16491](https://trac.sagemath.org/ticket/16491) - unify output of trigonometric functions for complex input
  * [#14801](https://trac.sagemath.org/ticket/14801) - Improved piecewise functions
- * [#9424](https://trac.sagemath.org/ticket/9424) - numerically evaluate sums (also in [functions page](./symbolics/functions))
+ * [#9424](https://trac.sagemath.org/ticket/9424) - numerically evaluate sums (also in [functions page](functions))
  * [#16397](https://trac.sagemath.org/ticket/16397) - symbolic cmp, stopgap [#19465](https://trac.sagemath.org/ticket/19465)
  * [#16203](https://trac.sagemath.org/ticket/16203) - conversion from SR.series() to PowerSeries(SR) gives unexpected result
  * [#15451](https://trac.sagemath.org/ticket/15451) - limit wrongly gives ZeroDivisionError
@@ -524,7 +524,7 @@
  * [#11238](https://trac.sagemath.org/ticket/11238) - Integral bug
  * [#11656](https://trac.sagemath.org/ticket/11656) - additional assumptions needed for simplification
  * [#16941](https://trac.sagemath.org/ticket/16941) - Add a hold parameter for symbolic integrals
- * [#9908](https://trac.sagemath.org/ticket/9908) - a sum returns hypergeometric functions  (also in [functions page](./symbolics/functions))
+ * [#9908](https://trac.sagemath.org/ticket/9908) - a sum returns hypergeometric functions  (also in [functions page](functions))
  * [#11894](https://trac.sagemath.org/ticket/11894) - about an infinite sum appearing on NMBRTHRY list.
  * [#12708](https://trac.sagemath.org/ticket/12708) - waiting for new upstream (Maxima) release.
  * [#13712](https://trac.sagemath.org/ticket/13712) - wrong result from infinite sum (Maxima bug).
