@@ -54,18 +54,18 @@ The color of the report page icon indicates the status of the ticket. See the re
 
 It is safer to run the patchbot in an unused sage install.
 
-[This is Trac macro span caried over by migration](https://trac.sagemath.org/wiki/WikiMacros#span-macro) called with arguments (style=background:
+[This is the Trac macro *span* that was inherited from the migration](https://trac.sagemath.org/wiki/WikiMacros#span-macro) called with arguments (style=background:
 
 or using PyPI:
 
-[This is Trac macro span caried over by migration](https://trac.sagemath.org/wiki/WikiMacros#span-macro) called with arguments (style=background:
+[This is the Trac macro *span* that was inherited from the migration](https://trac.sagemath.org/wiki/WikiMacros#span-macro) called with arguments (style=background:
 
 
 Dependencies: shell commands *git*; *tar*; *wget*
 
 *pyflakes* and *pycodestyle* will be installed by pip if not already installed.
 
-[This is Trac macro span caried over by migration](https://trac.sagemath.org/wiki/WikiMacros#span-macro) called with arguments (style=background:
+[This is the Trac macro *span* that was inherited from the migration](https://trac.sagemath.org/wiki/WikiMacros#span-macro) called with arguments (style=background:
 
 You can instead register [here](owners).
 
@@ -90,7 +90,7 @@ Before running the patchbot make sure that the following two commands produce no
     ./sage -t --all --long
 ```
 
-[This is Trac macro span caried over by migration](https://trac.sagemath.org/wiki/WikiMacros#span-macro) called with arguments (style=background:
+[This is the Trac macro *span* that was inherited from the migration](https://trac.sagemath.org/wiki/WikiMacros#span-macro) called with arguments (style=background:
 
 The patchbot should be run with *pip3* and *python3*. The version of Python must be at least 3.7.
 
