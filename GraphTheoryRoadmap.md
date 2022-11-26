@@ -9,7 +9,7 @@ This page aims at documenting the progress of the Graph Theory component of Sage
 
 # Comparison with other graph theory software
 
-* [This is the Trac macro *Mathematica* that was inherited from the migration](https://trac.sagemath.org/wiki/WikiMacros#Mathematica-macro) page aims at comparing the features implemented in Mathematica that are missing in Sage.
+* [This](Mathematica Graph Theory ) page aims at comparing the features implemented in Mathematica that are missing in Sage.
 
 
 # Missing features
