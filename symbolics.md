@@ -21,9 +21,9 @@
 
 
 ## Links for these tickets
- * [calculus or symbolics tickets tagged `needs_review`](http://trac.sagemath.org/query?status=needs_review&group=type&component=calculus&component=symbolics&order=priority&col=id&col=summary&col=priority&col=reviewer&col=author&col=dependencies&row=description)
- * [calculus or symbolics tickets tagged `needs_{work,info}`](http://trac.sagemath.org/query?status=needs_info&status=needs_work&group=type&component=calculus&component=symbolics&order=priority&col=id&col=summary&col=priority&col=author&col=dependencies&row=description)
- * [calculus or symbolics tickets still tagged `new`](http://trac.sagemath.org/query?status=new&component=calculus&component=symbolics&group=type&col=id&col=summary&col=priority&col=author&col=reviewer&col=dependencies&order=priority)
+ * [calculus or symbolics tickets tagged `needs_review`](https://trac.sagemath.org/query?status=needs_review&group=type&component=calculus&component=symbolics&order=priority&col=id&col=summary&col=priority&col=reviewer&col=author&col=dependencies&row=description)
+ * [calculus or symbolics tickets tagged `needs_{work,info}`](https://trac.sagemath.org/query?status=needs_info&status=needs_work&group=type&component=calculus&component=symbolics&order=priority&col=id&col=summary&col=priority&col=author&col=dependencies&row=description)
+ * [calculus or symbolics tickets still tagged `new`](https://trac.sagemath.org/query?status=new&component=calculus&component=symbolics&group=type&col=id&col=summary&col=priority&col=author&col=reviewer&col=dependencies&order=priority)
 
 
 ## Solve tickets

@@ -10,7 +10,7 @@ for further collaborations).
 
 ## Overview
 
-[All Sage-Combinat tickets](http://trac.sagemath.org/query?groupdesc=1&group=status&cc=~sage-combinat&max=103&col=id&col=summary&col=type&col=status&col=priority&col=milestone&col=)
+[All Sage-Combinat tickets](https://trac.sagemath.org/query?groupdesc=1&group=status&cc=~sage-combinat&max=103&col=id&col=summary&col=type&col=status&col=priority&col=milestone&col=)
 
 
 ## Progress of the migration from MuPAD to Sage

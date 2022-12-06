@@ -1,13 +1,13 @@
-, [doc](http://trac.sagemath.org/query?status=needs_info&status=needs_review&status=needs_work&status=new&status=positive_review&group=status&max=200&component=documentation&order=changetime&col=id&col=changetime&col=component&col=status&col=summary&desc=1),
-[misc](http://trac.sagemath.org/query?status=needs_info&status=needs_review&status=needs_work&status=new&status=positive_review&group=status&max=200&component=misc&order=changetime&col=id&col=changetime&col=component&col=status&col=summary&desc=1),
-[notebook](http://trac.sagemath.org/query?status=needs_info&status=needs_review&status=needs_work&status=new&status=positive_review&group=status&max=200&component=notebook&order=changetime&col=id&col=changetime&col=component&col=status&col=summary&desc=1)
+, [doc](https://trac.sagemath.org/query?status=needs_info&status=needs_review&status=needs_work&status=new&status=positive_review&group=status&max=200&component=documentation&order=changetime&col=id&col=changetime&col=component&col=status&col=summary&desc=1),
+[misc](https://trac.sagemath.org/query?status=needs_info&status=needs_review&status=needs_work&status=new&status=positive_review&group=status&max=200&component=misc&order=changetime&col=id&col=changetime&col=component&col=status&col=summary&desc=1),
+[notebook](https://trac.sagemath.org/query?status=needs_info&status=needs_review&status=needs_work&status=new&status=positive_review&group=status&max=200&component=notebook&order=changetime&col=id&col=changetime&col=component&col=status&col=summary&desc=1)
 
-== Sage activity ([more](http://trac.sagemath.org/query?status=needs_info&status=needs_review&status=needs_work&status=new&status=positive_review&order=changetime&desc=1&col=ticket&col=changetime&col=component&col=status&col=summary)) == 
+== Sage activity ([more](https://trac.sagemath.org/query?status=needs_info&status=needs_review&status=needs_work&status=new&status=positive_review&order=changetime&desc=1&col=ticket&col=changetime&col=component&col=status&col=summary)) == 
 
 [This is the Trac macro *TicketQuery* that was inherited from the migration](https://trac.sagemath.org/wiki/WikiMacros#TicketQuery-macro) called with arguments (max=15,status=needs_info
 
 
-## SageNB activity ([more](http://trac.sagemath.org/query?max=200&status=needs_info&status=needs_review&status=needs_work&status=new&status=positive_review&component=notebook&order=changetime&desc=1&col=ticket&col=changetime&col=component&col=status&col=summary))
+## SageNB activity ([more](https://trac.sagemath.org/query?max=200&status=needs_info&status=needs_review&status=needs_work&status=new&status=positive_review&component=notebook&order=changetime&desc=1&col=ticket&col=changetime&col=component&col=status&col=summary))
 
 [This is the Trac macro *TicketQuery* that was inherited from the migration](https://trac.sagemath.org/wiki/WikiMacros#TicketQuery-macro) called with arguments (max=15,status=needs_info
 
