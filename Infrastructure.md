@@ -4,15 +4,12 @@ Please mark which services still need to find a new home, with the system requir
 
 [This is the Trac macro *PageOutline* that was inherited from the migration](https://trac.sagemath.org/wiki/WikiMacros#PageOutline-macro)
 
-
 # Current services
-
 
 ## DNS
   * registrant: was
   * admin: was, schilly
   * tech contact: was, schilly
-
 
 ## ask.sagemath.org
   * purpose: webserver where users can get support
@@ -31,7 +28,6 @@ Please mark which services still need to find a new home, with the system requir
     * there are two machines : ask-sagemath and ask-sagemath-db
 
 
-
 ## backup
   * purpose: keep the data of various services in a separate place
   * hosted at: [Mathematics lab](https://www.math.u-psud.fr/?lang=fr), Université Paris Sud (Orsay)
@@ -45,7 +41,6 @@ Please mark which services still need to find a new home, with the system requir
     * https://wiki.sagemath.org
 
 
-
 ## doc.sagemath.org, planet.sagemath.org, www.sagemath.org
   * purpose: on-line browsable documentation + web homepage
   * hosted at: github.io
@@ -54,7 +49,6 @@ Please mark which services still need to find a new home, with the system requir
   * admin: everyone who is on the github group for sagemath
   * contact: schilly for the website
   * url: https://doc.sagemath.org https://planet.sagemath.org https://www.sagemath.org
-
 
 ## files.sagemath.org, fileserver.sagemath.org, old.files.sagemath.org
   * purpose: main files, spkgs, and backup of "other" files
@@ -66,7 +60,6 @@ Please mark which services still need to find a new home, with the system requir
   * admin: ohanar?
   * url: http://files.sagemath.org http://fileserver.sagemath.org http://old.files.sagemath.org
 
-
 ## git.sagemath.org, trac.sagemath.org
   * purpose: development tools, they share the same host
   * hosted at: google ?
@@ -76,17 +69,14 @@ Please mark which services still need to find a new home, with the system requir
   * contact: no real organisation yet, go to sage-devel
   * url: https://git.sagemath.org https://trac.sagemath.org
 
-
 ## GitHub organization for SageMath
   * url: https://github.com/sagemath
   * admin: schilly, vbraun
-
 
 ## GitLab organization for SageMath
 
   * url: https://gitlab.com/sagemath
   * admin: embray, jrueth
-
 
 ## build.sagemath.org
   * purpose: distribute and gathers automatic binary building on volunteer's machines
@@ -96,7 +86,6 @@ Please mark which services still need to find a new home, with the system requir
   * admin: ??
   * contact: ??
   * url: http://build.sagemath.org
-
 
 ## patchbot.sagemath.org
   * purpose: distribute and gathers automatic ticket testing on volunteer's machines
@@ -111,7 +100,6 @@ Please mark which services still need to find a new home, with the system requir
   * local tech contact: Alain Sartout
   * url: https://patchbot.sagemath.org
 
-
 ## rsync.sagemath.org
   * purpose: the seed for mirrors, see MirrorNetwork for more details
   * hosted at: University of Washington
@@ -123,7 +111,6 @@ Please mark which services still need to find a new home, with the system requir
   * admin: schilly
   * contact: schilly
   * url: http://rsync.sagemath.org
-
 
 ## sagecell.sagemath.org
   * purpose: allow embedding sage computations within a webpage
@@ -140,7 +127,6 @@ Please mark which services still need to find a new home, with the system requir
   * contact: novoselt
   * available urls: http://aleph.sagemath.org, https://sagecell.sagemath.org
 
-
 ## wiki.sagemath.org
   * purpose: the wiki you are reading!
   * [#33725](https://trac.sagemath.org/ticket/33725): Migrate wiki.sagemath.org to trac.sagemath.org/wiki
@@ -153,27 +139,22 @@ Please mark which services still need to find a new home, with the system requir
   * formerly hosted at: cloud.google.com
   * possible issue in migration: the database of user accounts is synced from trac when this latter is modified (incron)
 
-
 ## DockerHub organization
   * purpose: distribute SageMath Docker images
   * hosted at: https://hub.docker.com/u/sagemath/
   * admin: embray, jrueth
   * other: slelievre also has push access
 
-
 # Defunct services
-
 
 ## sagenb.org
   * purpose: public notebook,
   * state: end of life; redirects to [CoCalc](https://cocalc.com/)
   * volunteers to provide worksheets back to the users: dimpase, tmonteil, vdelecroix
 
-
 ## sageb0t
   * purpose: turn pull requests on GitHub into trac tickets
   * contact: robertwb
-
 
 ## zulip.sagemath.org
   * purpose: chat system

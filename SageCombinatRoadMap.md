@@ -7,11 +7,9 @@ names for topics you contributed to or would be interested in
 contributing to (this helps knowing who does what and who to contact
 for further collaborations).
 
-
 ## Overview
 
 [All Sage-Combinat tickets](https://trac.sagemath.org/query?groupdesc=1&group=status&cc=~sage-combinat&max=103&col=id&col=summary&col=type&col=status&col=priority&col=milestone&col=)
-
 
 ## Progress of the migration from MuPAD to Sage
 
@@ -42,7 +40,6 @@ for further collaborations).
 | Database access                  |100%    |                               |
 | MachineIntegerListsLex           |  0%    | Will be easy via cython       |
 | Basic abstract data structures   |100%    | (fast stacks, AVL, dancing links) compares to just the basic ones in MuPAD + no real way to implement some with serious speed ourselves     |
-
 
 ## Road map
 
@@ -183,7 +180,6 @@ for further collaborations).
 
 * Sage-Combinat workflow:
   * Write down the properties we want our workflow to have, and improve it!
-
 
 ## History
 

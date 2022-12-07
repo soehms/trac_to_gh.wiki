@@ -3,7 +3,6 @@
 
 See [Surveying the mathematical software landscape](https://trac.sagemath.org/wiki/WikiStart#Surveyingthemathematicalsoftwarelandscape)
 
-
 ## Upstream projects
 
   * Many of the [packages in the SageMath distribution](https://doc.sagemath.org/html/en/reference/spkg/) are upstream packages for the SageMath library.
@@ -14,13 +13,11 @@ See [Surveying the mathematical software landscape](https://trac.sagemath.org/wi
     * [[https://github.com/|GitHub]]
     * [[https://moinmo.in|MoinMoin]]
 
-
 ## Upgrading and updating upstream packages
 
   * See task ticket [#33774](https://trac.sagemath.org/ticket/33774)
   * The Fedora people have a useful tool to track upstream version changes: https://release-monitoring.org/
   * [repology: sagemath_develop](https://repology.org/projects/?search=&maintainer=&category=&inrepo=sagemath_develop&notinrepo=&repos=&families=&repos_newest=&families_newest=&outdated=on) has much broader coverage.
-
 
 ## Sage trac tickets about upgrades, updates, packages
 

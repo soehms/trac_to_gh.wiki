@@ -7,17 +7,14 @@
 [All tickets with tag Cernay2012](https://trac.sagemath.org/query?group=component&order=priority&col=id&col=summary&col=status&col=type&col=priority&col=milestone&col=component&keywords=~Cernay2012&row=description)
 
 
-
 ### Indexed Expressions
 
  * [#11576](https://trac.sagemath.org/ticket/11576)
-
 
 ### Basic combinatorial objects
 
  * Integer Vectors [#12453](https://trac.sagemath.org/ticket/12453) : Refactor integer vectors using ClonableIntArray Cython data structure (need works)
  * Compositions (to come...)
-
 
 ### Other Tickets
 

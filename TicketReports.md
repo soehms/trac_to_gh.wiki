@@ -1,7 +1,6 @@
 
  See *[custom query](http://trac.sagemath.org/sage_trac/query)* to make your own queries.
 
-
 ## Tickets to Work On
 
 *[report:75 Tickets needing review] ([This is the Trac macro *TicketQuery* that was inherited from the migration](https://trac.sagemath.org/wiki/WikiMacros#TicketQuery-macro) called with arguments (status=needs_review,format=count))* -- most recent first
@@ -18,13 +17,11 @@
 
 *[report:58 Old tickets]* -- active tickets sorted by modification time, oldest first; many older tickets are likely no longer valid
 
-
 ### Blockers
 
 *[report:43 Open Blocker tickets]* -- includes positively reviewed blockers for the release manager's convenience.
 
 *[report:44 Blockers for the current release]* -- includes positively reviewed blockers for the release manager's convenience.
-
 
 ## My Tickets
 
@@ -50,7 +47,7 @@
 | My attachments | \
 | [report:77 by component] | [report:76 by time] |
 
-== Bugs == 
+## Bugs
 
 |Active bugs ([This is the Trac macro *TicketQuery* that was inherited from the migration](https://trac.sagemath.org/wiki/WikiMacros#TicketQuery-macro) called with arguments (status=new tickets) | \
 |-----------------------------------------------------------------------------------------------:--------------------------------------------------------------------------------------------------|--
@@ -63,7 +60,6 @@
 | [report:68 by component] | [report:72 by priority] |
 |All, including closed ([This is the Trac macro *TicketQuery* that was inherited from the migration](https://trac.sagemath.org/wiki/WikiMacros#TicketQuery-macro) called with arguments (type=defect,format=count) tickets) | \
 | [report:67 by component] | [report:73 by priority]  |
-
 
 ## All Tickets
 
@@ -79,7 +75,6 @@
 |All, including closed ([This is the Trac macro *TicketQuery* that was inherited from the migration](https://trac.sagemath.org/wiki/WikiMacros#TicketQuery-macro) called with arguments (format=count) tickets) | \
 | [report:50 by component] |                     | [report:6 by milestone]  |                         |
 
-
 ## Trac Activity (aka leaderboard)
 
 | [report:36 1 month] |
@@ -88,17 +83,14 @@
 | [report:45 1 year] |
 | [report:89 All time] |
 
-
 ## Other Reports
 
  * [report:46 Tickets needing review with no reviewer]
  * [report:22 Open Tickets and Participants]
 
-
 ## Original Reports
 
 [View Original Ticket Report List](http://trac.sagemath.org/sage_trac/report)
-
 
 ## Making new reports
 

@@ -7,11 +7,9 @@ Up to March 2018 all `bool(obj1 rel obj2)` queries, with one of the objects a sy
 
 The ticket [#19162](https://trac.sagemath.org/ticket/19162) outlines an interface that solves the problem. The roadmap to it however is unclear, even if there were interested reviewers. This page tries to collect all available information.
 
-
 ## Modules using `Expression.__nonzero__`
 
 About 320 files under `src/sage` have doctests that, directly or indirectly, call `Expression.__nonzero__`. Notable unaffected major sections are finance, game_theory, homology, logic, matroids, monoids, probability, quadratic_forms, quivers, and sat. This is not surprising because usually it works, and performance is only a secondary consideration. Also the fact that equality has several different meanings with expressions is not widely appreciated.
-
 
 ## Relevant tickets
 

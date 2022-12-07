@@ -7,7 +7,6 @@ See a list of some patchbot names and their owners at [patchbot/owners](owners).
 
 This is still very much a work in progress. The latest version of the code lives at http://github.com/sagemath/sage-patchbot.
 
-
 ## Lists of reports
 
 You can see the status of several tickets at the same time (replace xxxx by your user name): 
@@ -15,7 +14,6 @@ You can see the status of several tickets at the same time (replace xxxx by your
 For the tickets you participated in, see https://patchbot.sagemath.org/ticket/?base=develop&participant=xxxx
 
 For the tickets you authored, see https://patchbot.sagemath.org/ticket/?base=develop&author=xxxx
-
 
 ### Ticket Status
 
@@ -45,11 +43,9 @@ The color of the report page icon indicates the status of the ticket. See the re
 
 ![](https://patchbot.sagemath.org/svg/Spkg, width=48) *Spkg* This is related to an spkg. The patchbot will only check the spkg installation.
 
-
 ### Hints and tricks
 
  * To rerun tests (even though the branch was not modified) add the kick parameter, e.g., http://patchbot.sagemath.org/ticket/12345/?kick
-
 ## Installing the patchbot
 
 It is safer to run the patchbot in an unused sage install.
@@ -69,7 +65,6 @@ Dependencies: shell commands *git*; *tar*; *wget*
 
 You can instead register [here](owners).
 
-
 ## Installing optional packages
 
 You are allowed and in fact even encouraged to install optional packages in sage before running the patchbot. When doing so, please keep in mind that certain optional packages require things outside of sage to be installed. 
@@ -79,7 +74,6 @@ The following list of commands is handy if one wants to install _all_ optional p
 sage -pip install service_identity
 apt-get install graphviz pandoc build-essential libxml2 libxml2-dev
 ```
-
 
 ## Running the patchbot
 
@@ -113,7 +107,6 @@ Several other options are available, see *--help*
 *--skip-doc-clean* the "make doc-clean" is not run during the patchbot initialization. Useful if your machine does not have enough ram to build the documentation in a single round.
 
 If the patchbot process receives the signal SIGUSR1 (using `kill -s SIGUSR1 pid`), it will gracefully stop after finishing its job on the ticket it is currently working on.
-
 
 ## Configuration
 
@@ -150,7 +143,6 @@ The list of configurable entities are:
 | _sage_root_           | string          |        | the path to the directory containing the sage installation |
 | _plugins_               | list of strings | _see below_ | the plugins to use                                                                |
 | _test_options_               | string         | "" | anything that can be passed to sage -t --optional, for example "sage,external" or "sage,internet"                                            |
-
 
 ### bonus
 
@@ -196,13 +188,11 @@ But you could add
      }
 ```
 
-
 ## Looking at patchbot activities
 
 Remotely, you can have a look at the last tickets tested by patchbots at https://patchbot.sagemath.org/ and the tests without tickets applied can be found at http://patchbot.sagemath.org/ticket/0/.
 
 On your machine, the patchbot writes a summary of its activities in $SAGE_ROOT/logs/patchbot/history.txt
-
 
 ## using an ipython session
 
@@ -234,7 +224,6 @@ The argument dictionary must contain at least:
 {'sage_root': path to the sage local repository}
 ```
 
-
 ## Example Configuration and Run-Scripts
 
 Installation via
@@ -260,7 +249,6 @@ Script `bin/run-patchbot`:
 ```
 LANG=C python3 -m sage_patchbot.patchbot --config=/local/sage-patchbot/config.json
 ```
-
 
 ## Running the patchbot on GitHub Actions
 

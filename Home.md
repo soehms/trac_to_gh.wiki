@@ -1,6 +1,5 @@
 
 ```
-
 # 🚨 BROADCAST 🚨
 
 For maintenance, the **trac server will be switched off on Saturday** 10 / 09 / 2022 from 7:00 to 23:00 (Paris Time).
@@ -9,11 +8,9 @@ Sorry for the inconvenience, and thanks for your patience. Please go relax again
 
 The trac server is currently running in **slightly degraded mode**. Some advanced features are not yet working.
 ```
-
 # Moving to Github!
 
 Sage development will soon move from Trac to Github! This was decided in a [vote on sage-devel](https://groups.google.com/g/sage-devel/c/7h5JoRgHpxY) that closed on Oct 5, 2022. The migration work is coordinated in [#30363](https://trac.sagemath.org/ticket/30363).
-
 
 # Welcome to the SageMath Development Organization Page
 
@@ -21,7 +18,6 @@ Sage development will soon move from Trac to Github! This was decided in a [vote
 View our [Code of Conduct](https://github.com/sagemath/sage/blob/develop/CODE_OF_CONDUCT.md).
 
 The Sage Trac server (this web page) manages *tickets*, the equivalents of Issues and Pull Requests (PRs).  In addition to bug reports, also ideas for features to add to SageMath are appropriate as tickets. 
-
 
 ## Getting started
 
@@ -33,7 +29,6 @@ To create tickets, add comments on tickets, and edit wiki pages on this site, yo
 *Users with legacy sage-trac accounts* (account names not starting with "gh-") should use the [Login](https://trac.sagemath.org/login) link. Do _not_ to use GitHub login, as it will be treated as a separate user from their original account (unless you actively prefer to switch).
 
 The [Help/Guide](TracGuide) link in the top right corner provides help with the Trac server.
-
 
 ## Reporting a bug
 
@@ -61,7 +56,6 @@ You can also use backticks (```) to demarcate inline code snippets, etc. This is
 
 SageMath makes use of many upstream projects, which have their own bug tracking pages. A selection: [Cython](https://github.com/cython/cython), [fflas-ffpack](https://github.com/linbox-team/fflas-ffpack/issues), [GAP](https://github.com/gap-system/gap/issues), [GCC](https://gcc.gnu.org/bugzilla/) ([instructions](https://gcc.gnu.org/bugs/)), [Givaro](https://github.com/linbox-team/givaro/issues), [JMol](https://sourceforge.net/p/jmol/bugs/), [LinBox](https://github.com/linbox-team/linbox/issues), [Maxima](https://sourceforge.net/p/maxima/bugs/), [Numpy](https://github.com/numpy/numpy/issues), [PARI/GP](https://pari.math.u-bordeaux.fr/Bugs/) ([instructions](https://pari.math.u-bordeaux.fr/Bugs/Reporting.html)), [Python](https://bugs.python.org/), [Singular](https://www.singular.uni-kl.de:8002/trac/).
 
-
 ## Following the pulse of development
 
 Follow the [Trac development timeline](https://trac.sagemath.org/timeline) or [active tickets by time](https://trac.sagemath.org/report/92), or view [[other ticket reports](TicketReports)].
@@ -76,7 +70,6 @@ Explore the [Open meta-tickets on larger tasks](https://trac.sagemath.org/report
 
 Discuss in [sage-devel](https://groups.google.com/g/sage-devel) or one of [our other development groups](https://www.sagemath.org/development-groups.html).
 
-
 ## Contributing by working on tickets
 
 Our [FAQ on contributing to SageMath](https://doc.sagemath.org/html/en/faq/faq-contribute.html) will take you to sections [Working on tickets](https://doc.sagemath.org/html/en/developer/trac.html#working-on-tickets) and [Working with git](https://doc.sagemath.org/html/en/developer/manual_git.html) in the [Developer's Guide](https://www.sagemath.org/doc/developer/).
@@ -87,7 +80,6 @@ When opening a ticket to make a feature request or to plan a project, you may fi
 ![](ticket_badges.png, 547px)
 
 After pushing a branch to a ticket, the ticket will show badges linking to results of automated tests that run on the [patchbot](patchbot) and other [tests that run on GitHub Actions](https://trac.sagemath.org/wiki/ReleaseTours/sage-9.6#Newdevelopertools).
-
 
 ## Surveying the mathematical software landscape
 
@@ -110,13 +102,11 @@ The SageMath project is a major integrating force in the math software landscape
 
 This table is being moved to the Sage developer's guide in [#34526](https://trac.sagemath.org/ticket/34526); do not edit.
 
-
 ## Maintaining the social and technical infrastructure
 
 Participate in or help organize [Workshops and other activities](https://wiki.sagemath.org/), or [contribute to the Sage community by answering questions](https://wiki.sagemath.org/contribute/AnswerQuestions).
 
 You can also help maintain the [Technical project infrastructure](Infrastructure).
-
 
 ## Additional formatting hints
 
@@ -179,12 +169,11 @@ diff --git a/bar b/bar
 }}}
 To avoid an automatic wikilink for non-code names like GitHub, prepend it with an exclamation mark: `GitHub`. See WikiFormatting for more information.
 
-
 ## Account Names Mapped to Real Names
 
 The list of over 600 account holders in Sage's Trac that was here is now merged to the  [contributors.xml](https://github.com/sagemath/website/blob/master/conf/contributors.xml) through [Github PR](https://github.com/sagemath/website/pull/311). The merged developers list is at [SageMath developer world map](https://www.sagemath.org/development-map.html). 
 
-== Legacy sage-trac Account Request == #legacy-account-request
+## Legacy sage-trac Account Request
 
 If you cannot create a GitHub account, need to edit the SageMath Wiki, or have other special needs, you may request a local account on this site, by reading the [trac guidelines](https://www.sagemath.org/doc/developer/trac.html), then sending an email to sage-trac-account AT googlegroups DOT com that contains *all* of the following:
 
