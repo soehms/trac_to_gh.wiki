@@ -1,4 +1,5 @@
-. Question mark means that the information is not confirmed, please edit if you know more... and *note the date of your update* so that current and stale information can be distinguished.
+This page aims to keep information public about Sage's infrastructure.
+Question mark means that the information is not confirmed, please edit if you know more... and *note the date of your update* so that current and stale information can be distinguished.
 
 Please mark which services still need to find a new home, with the system requirements and the deadline.
 
@@ -115,8 +116,8 @@ Please mark which services still need to find a new home, with the system requir
 ## sagecell.sagemath.org
   * purpose: allow embedding sage computations within a webpage
   * hosted at:
-    * [[Goethe-Universität|www.uni-frankfurt.de]] (Frankfurt, Germany)
-    * [[https://www.uam.es|Universidad Autónoma de Madrid]] (Madrid, Spain)
+    * [Goethe-Universität](https://www.uni-frankfurt.de) (Frankfurt, Germany)
+    * [Universidad Autónoma de Madrid](https://www.uam.es) (Madrid, Spain)
     * Google Compute Engine (Council Bluffs, Iowa, USA)
   * technology used: production installation requires a dedicated server (either physical or virtual)
   * resources needed:

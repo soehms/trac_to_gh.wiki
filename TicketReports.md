@@ -1,5 +1,6 @@
+# Ticket Reports
 
- See *[custom query](http://trac.sagemath.org/sage_trac/query)* to make your own queries.
+See *[custom query](http://trac.sagemath.org/sage_trac/query)* to make your own queries.
 
 ## Tickets to Work On
 

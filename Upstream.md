@@ -1,5 +1,6 @@
+# SageMath: upstream projects
 
- Per [Wikipedia](https://en.wikipedia.org/wiki/Upstream_(software_development)), in software development, "upstream" refers to a direction toward the original authors or maintainers of software.
+Per [Wikipedia](https://en.wikipedia.org/wiki/Upstream_(software_development)), in software development, "upstream" refers to a direction toward the original authors or maintainers of software.
 
 See [Surveying the mathematical software landscape](https://trac.sagemath.org/wiki/WikiStart#Surveyingthemathematicalsoftwarelandscape)
 
@@ -7,11 +8,11 @@ See [Surveying the mathematical software landscape](https://trac.sagemath.org/wi
 
   * Many of the [packages in the SageMath distribution](https://doc.sagemath.org/html/en/reference/spkg/) are upstream packages for the SageMath library.
   * Used for the infrastructure:
-    * [[https://trac.edgewall.org|Trac]]
-    * [[https://askbot.com|Askbot]]
-    * [[https://groups.google.com/|Google groups]]
-    * [[https://github.com/|GitHub]]
-    * [[https://moinmo.in|MoinMoin]]
+    * [Trac](https://trac.edgewall.org)
+    * [Askbot](https://askbot.com)
+    * [Google groups](https://groups.google.com/)
+    * [GitHub](https://github.com/)
+    * [MoinMoin](https://moinmo.in)
 
 ## Upgrading and updating upstream packages
 

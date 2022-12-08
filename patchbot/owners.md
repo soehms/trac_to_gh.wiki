@@ -1,5 +1,6 @@
+# SageMath patchbots and their owners
 
- Please register patchbots below, giving contact details
+Please register patchbots below, giving contact details
 (e.g. a Sage Trac username) for the owner of each patchbot.
 
 This helps contact the owner when a patchbot is stuck.

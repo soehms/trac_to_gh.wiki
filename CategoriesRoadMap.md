@@ -1,5 +1,6 @@
+# Categories for the working mathematics programmer (status and roadmap)
 
- This page describes the status and roadmap for the category framework
+This page describes the status and roadmap for the category framework
 in Sage
 
 With special thanks to Robert Bradshaw, Volker Braun, Nils Bruin,

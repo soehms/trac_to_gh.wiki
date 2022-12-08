@@ -1,4 +1,5 @@
-, [doc](https://trac.sagemath.org/query?status=needs_info&status=needs_review&status=needs_work&status=new&status=positive_review&group=status&max=200&component=documentation&order=changetime&col=id&col=changetime&col=component&col=status&col=summary&desc=1),
+[Blockers](https://trac.sagemath.org/query?priority=blocker&group=status&status=needs_info&status=needs_review&status=needs_work&status=new&col=ticket&col=changetime&col=component&col=summary), [report:14 NW], [report:30 NR], [report:32 PR], [report:33 recent activity],
+[doc](https://trac.sagemath.org/query?status=needs_info&status=needs_review&status=needs_work&status=new&status=positive_review&group=status&max=200&component=documentation&order=changetime&col=id&col=changetime&col=component&col=status&col=summary&desc=1),
 [misc](https://trac.sagemath.org/query?status=needs_info&status=needs_review&status=needs_work&status=new&status=positive_review&group=status&max=200&component=misc&order=changetime&col=id&col=changetime&col=component&col=status&col=summary&desc=1),
 [notebook](https://trac.sagemath.org/query?status=needs_info&status=needs_review&status=needs_work&status=new&status=positive_review&group=status&max=200&component=notebook&order=changetime&col=id&col=changetime&col=component&col=status&col=summary&desc=1)
 

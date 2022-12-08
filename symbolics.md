@@ -1,5 +1,6 @@
+This page gives an overview of open symbolics issues.  If you notice a symbolics or calculus issue that is not listed on this page, feel free to add it to the relevant section below.
 
- [This is the Trac macro *PageOutline* that was inherited from the migration](https://trac.sagemath.org/wiki/WikiMacros#PageOutline-macro)
+[This is the Trac macro *PageOutline* that was inherited from the migration](https://trac.sagemath.org/wiki/WikiMacros#PageOutline-macro)
 
 ## Other Symbolic pages
  * [Symbolic functions](functions)
@@ -75,14 +76,14 @@
    * [#24316](https://trac.sagemath.org/ticket/24316) - sqrt(sin,cos...)
    * [#25636](https://trac.sagemath.org/ticket/25636) - ECL crash: x^m/sqrt(a + b*x^(2 - m))
    * `abs_integrate`-related errors (see [#12731](https://trac.sagemath.org/ticket/12731) for possibly disabling or raising warning always with it)
-     * #13097 - integral of ln(1+4/5*sin(x))
-     * #11590 - `sgn()` function (not reported upstream?)
-     * #14591 - cosh integral incorrect because of abs_integrate
-     * #17183 - another abs_integrate error
-     * #17468 - log(abs(sin())) problem
-     * #17511 - abs(sin(x)) and abs(cos(x)) are flat-out wrong
-     * #17910 - unsolved piecewise integrals metaticket
-     * #23271 - abs(sin(x)*cos(x))
+     * [#13097](https://trac.sagemath.org/ticket/13097) - integral of ln(1+4/5*sin(x))
+     * [#11590](https://trac.sagemath.org/ticket/11590) - `sgn()` function (not reported upstream?)
+     * [#14591](https://trac.sagemath.org/ticket/14591) - cosh integral incorrect because of abs_integrate
+     * [#17183](https://trac.sagemath.org/ticket/17183) - another abs_integrate error
+     * [#17468](https://trac.sagemath.org/ticket/17468) - log(abs(sin())) problem
+     * [#17511](https://trac.sagemath.org/ticket/17511) - abs(sin(x)) and abs(cos(x)) are flat-out wrong
+     * [#17910](https://trac.sagemath.org/ticket/17910) - unsolved piecewise integrals metaticket
+     * [#23271](https://trac.sagemath.org/ticket/23271) - abs(sin(x)*cos(x))
  * definite integrals
    * [#11164](https://trac.sagemath.org/ticket/11164) - sin(x)/x
    * [#11493](https://trac.sagemath.org/ticket/11493) - two different results with same numeric integral

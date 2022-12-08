@@ -1,5 +1,6 @@
+# Distribution and packaging of SageMath
 
- Here are some links and information about distributing Sage.
+Here are some links and information about distributing Sage.
 
 Related pages: [Sage wiki: days77/packaging](https://wiki.sagemath.org/days77/packaging), [Infrastructure](Infrastructure)
 
@@ -80,7 +81,7 @@ or distribution-agnostic, or even OS-agnostic.
 See https://repology.org/project/sagemath/versions for an overview of package versions.
 
   * general SageMath packaging mailing list:
-    [[https://groups.google.com/forum/#!forum/sage-packaging|sage-packaging]]
+    [sage-packaging](https://groups.google.com/forum/#!forum/sage-packaging)
 
 ## Arch-linux
 
@@ -106,9 +107,9 @@ See https://repology.org/project/sagemath/versions for an overview of package ve
   * repo: https://salsa.debian.org/math-team/sagemath
     * patches: https://salsa.debian.org/math-team/sagemath/-/tree/master/debian/patches
   * mailing list: https://lists.alioth.debian.org/mailman/listinfo/debian-science-sagemath
-    * see also [[https://lists.debian.org/debian-math/|debian-math mailing list]]
-    * earlier discussions happened on the [[https://lists.debian.org/debian-science/|debian-science mailing list]]
-    * Sage-side mailing list (dormant): [[https://groups.google.com/forum/#!forum/debian-sage|debian-sage]]
+    * see also [debian-math mailing list](https://lists.debian.org/debian-math/)
+    * earlier discussions happened on the [debian-science mailing list](https://lists.debian.org/debian-science/)
+    * Sage-side mailing list (dormant): [debian-sage](https://groups.google.com/forum/#!forum/debian-sage)
   * status pages: [master branch](http://people.debian.org/~thansen/debian-sage-status.html) [develop branch](http://people.debian.org/~thansen/debian-sage-dev-status.html)
   * bug tracker: [Debian bugs: package sagemath](https://bugs.debian.org/cgi-bin/pkgreport.cgi?pkg=sagemath)
   * people: Tobias Hansen, Julien Puydt, Jerome Benoit, Ximin Luo

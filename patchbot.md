@@ -1,5 +1,6 @@
+## The Sage Patchbot
 
- The patchbot pulls and applies git branches from Trac and can be found at https://patchbot.sagemath.org or from links on the individual Trac tickets (round badges in the ticket box). It also runs some [patchbot/plugins](plugins).
+The patchbot pulls and applies git branches from Trac and can be found at https://patchbot.sagemath.org or from links on the individual Trac tickets (round badges in the ticket box). It also runs some [patchbot/plugins](plugins).
 
 You can help by running your own patchbot. See below for instructions about installation and usage.
 

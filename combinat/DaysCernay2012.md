@@ -1,5 +1,6 @@
+## Project list for Sage-Combinat days in Orsay
 
- [Main workshop page.](http://wiki.sagemath.org/combinat/SageCombinatDaysCernay2012)
+[Main workshop page.](http://wiki.sagemath.org/combinat/SageCombinatDaysCernay2012)
 
 
 [Tickets needing review](https://trac.sagemath.org/query?status=needs_review&group=component&order=priority&col=id&col=summary&col=status&col=type&col=priority&col=milestone&col=component&keywords=~Cernay2012&row=description)

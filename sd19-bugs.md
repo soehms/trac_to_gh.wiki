@@ -1,5 +1,6 @@
+## Hit List
 
- Put your name and the bugs you plan to kill here.  : 
+Put your name and the bugs you plan to kill here.  : 
 
 
 ## Triage Session

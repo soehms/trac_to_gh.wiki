@@ -16,57 +16,57 @@ In the following list, I tried to make the functions link to the official docume
 
  * Edges
    * Sage
-     * [http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html#sage.graphs.generic_graph.GenericGraph.edge_iterator graphs.generic_graph.GenericGraph]
-       * [http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html#sage.graphs.generic_graph.GenericGraph.edge_iterator edge_iterator]
-       * [http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html#sage.graphs.generic_graph.GenericGraph.edges edges]
-       * [http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html#sage.graphs.generic_graph.GenericGraph.multiple_edges multiple_edges]
-     * [http://www.sagemath.org/doc/reference/sage/graphs/base/sparse_graph.html#sage.graphs.base.sparse_graph.SparseGraphBackend graphs.base.sparse_graph.SparseGraphBackend]
-       * [http://www.sagemath.org/doc/reference/sage/graphs/base/sparse_graph.html#sage.graphs.base.sparse_graph.SparseGraphBackend.iterator_edges iterator_edges]
-       * [http://www.sagemath.org/doc/reference/sage/graphs/base/sparse_graph.html#sage.graphs.base.sparse_graph.SparseGraphBackend.iterator_in_edges iterator_in_edges]
-       * [http://www.sagemath.org/doc/reference/sage/graphs/base/sparse_graph.html#sage.graphs.base.sparse_graph.SparseGraphBackend.iterator_out_edges iterator_out_edges]
-     * [http://www.sagemath.org/doc/reference/sage/graphs/base/dense_graph.html#sage.graphs.base.dense_graph.DenseGraphBackend graphs.base.dense_graph.DenseGraphBackend]
-       * [http://www.sagemath.org/doc/reference/sage/graphs/base/dense_graph.html#sage.graphs.base.dense_graph.DenseGraphBackend.iterator_edges iterator_edges]
-       * [http://www.sagemath.org/doc/reference/sage/graphs/base/dense_graph.html#sage.graphs.base.dense_graph.DenseGraphBackend.iterator_in_edges iterator_in_edges]
-       * [http://www.sagemath.org/doc/reference/sage/graphs/base/dense_graph.html#sage.graphs.base.dense_graph.DenseGraphBackend.iterator_out_edges iterator_out_edges]
+     * [graphs.generic_graph.GenericGraph](http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html#sage.graphs.generic_graph.GenericGraph.edge_iterator)
+       * [edge_iterator](http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html#sage.graphs.generic_graph.GenericGraph.edge_iterator)
+       * [edges](http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html#sage.graphs.generic_graph.GenericGraph.edges)
+       * [multiple_edges](http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html#sage.graphs.generic_graph.GenericGraph.multiple_edges)
+     * [graphs.base.sparse_graph.SparseGraphBackend](http://www.sagemath.org/doc/reference/sage/graphs/base/sparse_graph.html#sage.graphs.base.sparse_graph.SparseGraphBackend)
+       * [iterator_edges](http://www.sagemath.org/doc/reference/sage/graphs/base/sparse_graph.html#sage.graphs.base.sparse_graph.SparseGraphBackend.iterator_edges)
+       * [iterator_in_edges](http://www.sagemath.org/doc/reference/sage/graphs/base/sparse_graph.html#sage.graphs.base.sparse_graph.SparseGraphBackend.iterator_in_edges)
+       * [iterator_out_edges](http://www.sagemath.org/doc/reference/sage/graphs/base/sparse_graph.html#sage.graphs.base.sparse_graph.SparseGraphBackend.iterator_out_edges)
+     * [graphs.base.dense_graph.DenseGraphBackend](http://www.sagemath.org/doc/reference/sage/graphs/base/dense_graph.html#sage.graphs.base.dense_graph.DenseGraphBackend)
+       * [iterator_edges](http://www.sagemath.org/doc/reference/sage/graphs/base/dense_graph.html#sage.graphs.base.dense_graph.DenseGraphBackend.iterator_edges)
+       * [iterator_in_edges](http://www.sagemath.org/doc/reference/sage/graphs/base/dense_graph.html#sage.graphs.base.dense_graph.DenseGraphBackend.iterator_in_edges)
+       * [iterator_out_edges](http://www.sagemath.org/doc/reference/sage/graphs/base/dense_graph.html#sage.graphs.base.dense_graph.DenseGraphBackend.iterator_out_edges)
    * Mathematica --- [Edges](http://reference.wolfram.com/mathematica/Combinatorica/ref/Edges.html)[g] gives the list of edges in g. 
 
  * Graph
    * Sage
-     * [http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html generic graphs]
-     * [http://www.sagemath.org/doc/reference/sage/graphs/graph.html undirected graphs]
-     * [http://www.sagemath.org/doc/reference/sage/graphs/digraph.html directed graphs]
-     * [http://www.sagemath.org/doc/reference/sage/graphs/base/c_graph.html fast compiled graphs]
-     * [http://www.sagemath.org/doc/reference/sage/graphs/base/sparse_graph.html fast sparse graphs]
-     * [http://www.sagemath.org/doc/reference/sage/graphs/base/dense_graph.html fast dense graphs]
+     * [generic graphs](http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html)
+     * [undirected graphs](http://www.sagemath.org/doc/reference/sage/graphs/graph.html)
+     * [directed graphs](http://www.sagemath.org/doc/reference/sage/graphs/digraph.html)
+     * [fast compiled graphs](http://www.sagemath.org/doc/reference/sage/graphs/base/c_graph.html)
+     * [fast sparse graphs](http://www.sagemath.org/doc/reference/sage/graphs/base/sparse_graph.html)
+     * [fast dense graphs](http://www.sagemath.org/doc/reference/sage/graphs/base/dense_graph.html)
    * Mathematica --- [Graph](http://reference.wolfram.com/mathematica/Combinatorica/ref/Graph.html)[e, v, opts] represents a graph object where e is the list of edges annotated with graphics options, v is a list of vertices annotated with graphics options, and opts is a set of global graph options.
 
  * Number of edges
    * Sage
-     * [http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html#sage.graphs.generic_graph.GenericGraph graphs.generic_graph.GenericGraph]
-       * [http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html#sage.graphs.generic_graph.GenericGraph.num_edges num_edges]
-       * [http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html#sage.graphs.generic_graph.GenericGraph.size size]
-     * [http://www.sagemath.org/doc/reference/sage/graphs/base/c_graph.html#sage.graphs.base.c_graph.CGraphBackend graphs.base.c_graph.CGraphBackend]
-       * [http://www.sagemath.org/doc/reference/sage/graphs/base/c_graph.html#sage.graphs.base.c_graph.CGraphBackend.num_edges num_edges]
+     * [graphs.generic_graph.GenericGraph](http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html#sage.graphs.generic_graph.GenericGraph)
+       * [num_edges](http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html#sage.graphs.generic_graph.GenericGraph.num_edges)
+       * [size](http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html#sage.graphs.generic_graph.GenericGraph.size)
+     * [graphs.base.c_graph.CGraphBackend](http://www.sagemath.org/doc/reference/sage/graphs/base/c_graph.html#sage.graphs.base.c_graph.CGraphBackend)
+       * [num_edges](http://www.sagemath.org/doc/reference/sage/graphs/base/c_graph.html#sage.graphs.base.c_graph.CGraphBackend.num_edges)
    * Mathematica --- [M](http://reference.wolfram.com/mathematica/Combinatorica/ref/M.html)[g] gives the number of edges in the graph g. 
 
  * Number of vertices
    * Sage
-     * [http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html#sage.graphs.generic_graph.GenericGraph graphs.generic_graph.GenericGraph]
-       * [http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html#sage.graphs.generic_graph.GenericGraph.num_verts num_verts]
-       * [http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html#sage.graphs.generic_graph.GenericGraph.order order]
-     * [http://www.sagemath.org/doc/reference/sage/graphs/base/c_graph.html#sage.graphs.base.c_graph.CGraphBackend graphs.base.c_graph.CGraphBackend]
-       * [http://www.sagemath.org/doc/reference/sage/graphs/base/c_graph.html#sage.graphs.base.c_graph.CGraphBackend.num_verts num_verts]
+     * [graphs.generic_graph.GenericGraph](http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html#sage.graphs.generic_graph.GenericGraph)
+       * [num_verts](http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html#sage.graphs.generic_graph.GenericGraph.num_verts)
+       * [order](http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html#sage.graphs.generic_graph.GenericGraph.order)
+     * [graphs.base.c_graph.CGraphBackend](http://www.sagemath.org/doc/reference/sage/graphs/base/c_graph.html#sage.graphs.base.c_graph.CGraphBackend)
+       * [num_verts](http://www.sagemath.org/doc/reference/sage/graphs/base/c_graph.html#sage.graphs.base.c_graph.CGraphBackend.num_verts)
    * Mathematica --- [V](http://reference.wolfram.com/mathematica/Combinatorica/ref/V.html)[g] gives the order or number of vertices of the graph g.
 
  * Vertices
    * Sage
-     * [http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html#sage.graphs.generic_graph.GenericGraph graphs.generic_graph.GenericGraph]
-       * [http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html#sage.graphs.generic_graph.GenericGraph.vertex_iterator vertex_iterator]
-       * [http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html#sage.graphs.generic_graph.GenericGraph.vertices vertices]
-     * [http://www.sagemath.org/doc/reference/sage/graphs/base/c_graph.html#sage.graphs.base.c_graph.CGraph graphs.base.c_graph.CGraph]
-       * [http://www.sagemath.org/doc/reference/sage/graphs/base/c_graph.html#sage.graphs.base.c_graph.CGraph.verts verts]
-     * [http://www.sagemath.org/doc/reference/sage/graphs/base/c_graph.html#sage.graphs.base.c_graph.CGraphBackend graphs.base.c_graph.CGraphBackend]
-       * [http://www.sagemath.org/doc/reference/sage/graphs/base/c_graph.html#sage.graphs.base.c_graph.CGraphBackend.iterator_verts iterator_verts]
+     * [graphs.generic_graph.GenericGraph](http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html#sage.graphs.generic_graph.GenericGraph)
+       * [vertex_iterator](http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html#sage.graphs.generic_graph.GenericGraph.vertex_iterator)
+       * [vertices](http://www.sagemath.org/doc/reference/sage/graphs/generic_graph.html#sage.graphs.generic_graph.GenericGraph.vertices)
+     * [graphs.base.c_graph.CGraph](http://www.sagemath.org/doc/reference/sage/graphs/base/c_graph.html#sage.graphs.base.c_graph.CGraph)
+       * [verts](http://www.sagemath.org/doc/reference/sage/graphs/base/c_graph.html#sage.graphs.base.c_graph.CGraph.verts)
+     * [graphs.base.c_graph.CGraphBackend](http://www.sagemath.org/doc/reference/sage/graphs/base/c_graph.html#sage.graphs.base.c_graph.CGraphBackend)
+       * [iterator_verts](http://www.sagemath.org/doc/reference/sage/graphs/base/c_graph.html#sage.graphs.base.c_graph.CGraphBackend.iterator_verts)
    * Mathematica --- [Vertices](http://reference.wolfram.com/mathematica/Combinatorica/ref/Vertices.html)[g] gives the coordinates of each vertex of graph g embedded in a plane.
    
 
@@ -720,8 +720,8 @@ In the following list, I tried to make the functions link to the official docume
    * Mathematica --- [AllPairsShortestPath](http://reference.wolfram.com/mathematica/Combinatorica/ref/AllPairsShortestPath.html)[g] gives a matrix, where the `(i,j)^(th)` entry is the length of a shortest path in g  between vertices i  and j.
 
  * Bellman-Ford algorithm
-    * Sage --- #8714
-    * Mathematica --- [http://reference.wolfram.com/mathematica/Combinatorica/ref/BellmanFord.html BellmanFord][g, v] gives a shortest-path spanning tree and associated distances from vertex v of graph g. The shortest-path spanning tree is given by a list in which element i is the predecessor of vertex i in the shortest-path spanning tree. [http://reference.wolfram.com/mathematica/Combinatorica/ref/BellmanFord.html BellmanFord] works correctly even when the edge weights are negative, provided there are no negative cycles.
+    * Sage --- [#8714](https://trac.sagemath.org/ticket/8714)
+    * Mathematica --- [BellmanFord](http://reference.wolfram.com/mathematica/Combinatorica/ref/BellmanFord.html)[g, v] gives a shortest-path spanning tree and associated distances from vertex v of graph g. The shortest-path spanning tree is given by a list in which element i is the predecessor of vertex i in the shortest-path spanning tree. [BellmanFord](http://reference.wolfram.com/mathematica/Combinatorica/ref/BellmanFord.html) works correctly even when the edge weights are negative, provided there are no negative cycles.
 
  * Diameter
    * Sage ---
