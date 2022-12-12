@@ -77,7 +77,7 @@ Make sure you understand the review process, and the procedures for opening and 
 
 When opening a ticket to make a feature request or to plan a project, you may find our [Feature request guidelines](https://wiki.sagemath.org/feature_request_guidelines) helpful.
 
-<img src="ticket_badges.png" size=547px> 
+<img src="ticket_badges.png" width=547px> 
 
 After pushing a branch to a ticket, the ticket will show badges linking to results of automated tests that run on the [patchbot](patchbot) and other [tests that run on GitHub Actions](https://trac.sagemath.org/wiki/ReleaseTours/sage-9.6#Newdevelopertools).
 
