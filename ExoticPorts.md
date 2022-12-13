@@ -17,7 +17,7 @@ Related: [#29143](https://trac.sagemath.org/ticket/29143) - Add to tox.ini 32-bi
 
 In a few days I will build sage on a Raspberry Pi 4B with 4 GB running on a USB-ssd
 
-*  [[ https://groups.google.com/forum/#!topic/sage-devel/yngGVDsQ85k ]]
+*  [https://groups.google.com/forum/#!topic/sage-devel/yngGVDsQ85k ](https://groups.google.com/forum/#!topic/sage-devel/yngGVDsQ85k )
 
 
 ## SageMath 8.9

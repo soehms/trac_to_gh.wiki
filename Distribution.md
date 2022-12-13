@@ -2,7 +2,7 @@
 
 Here are some links and information about distributing Sage.
 
-Related pages: [Sage wiki: days77/packaging](https://wiki.sagemath.org/days77/packaging), [Infrastructure](Infrastructure)
+Related pages: [Sage wiki: days77/packaging](https://wiki.sagemath.org/days77/packaging), [[Infrastructure\|Infrastructure]]
 
 [This is the Trac macro *PageOutline* that was inherited from the migration](https://trac.sagemath.org/wiki/WikiMacros#PageOutline-macro)
 

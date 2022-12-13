@@ -1,10 +1,10 @@
 ## The Sage Patchbot
 
-The patchbot pulls and applies git branches from Trac and can be found at https://patchbot.sagemath.org or from links on the individual Trac tickets (round badges in the ticket box). It also runs some [patchbot/plugins](plugins).
+The patchbot pulls and applies git branches from Trac and can be found at https://patchbot.sagemath.org or from links on the individual Trac tickets (round badges in the ticket box). It also runs some [[patchbot/plugins\|patchbot-plugins]].
 
 You can help by running your own patchbot. See below for instructions about installation and usage.
 
-See a list of some patchbot names and their owners at [patchbot/owners](owners).
+See a list of some patchbot names and their owners at [[patchbot/owners\|patchbot-owners]].
 
 This is still very much a work in progress. The latest version of the code lives at http://github.com/sagemath/sage-patchbot.
 
@@ -20,29 +20,29 @@ For the tickets you authored, see https://patchbot.sagemath.org/ticket/?base=dev
 
 The color of the report page icon indicates the status of the ticket. See the report page itself for more details. The possible statuses are:
 
-![](https://patchbot.sagemath.org/svg/New, width=48) *New*
+<img src="https://patchbot.sagemath.org/svg/New" width=48> *New*
 
-![](https://patchbot.sagemath.org/svg/Pending, width=48) *Pending* A patchbot is currently running on this ticket. The patchbot may have stopped if the ticket was deemed unsafe.
+<img src="https://patchbot.sagemath.org/svg/Pending" width=48> *Pending* A patchbot is currently running on this ticket. The patchbot may have stopped if the ticket was deemed unsafe.
 
-![](https://patchbot.sagemath.org/svg/TestsPassed, width=48) *TestsPassed* Everything is okay, as far as a patchbot can tell.
+<img src="https://patchbot.sagemath.org/svg/TestsPassed" width=48> *TestsPassed* Everything is okay, as far as a patchbot can tell.
 
-![](https://patchbot.sagemath.org/svg/TestsPassedOnRetry, width=48) *TestsPassedOnRetry* Everything is okay, but only after several tentatives.
+<img src="https://patchbot.sagemath.org/svg/TestsPassedOnRetry" width=48> *TestsPassedOnRetry* Everything is okay, but only after several tentatives.
 
-![](https://patchbot.sagemath.org/svg/ApplyFailed, width=48) *ApplyFailed* The branch could not be applied. This can be caused by conflicts with other branches or dependencies. Try rebase your branch on the latest develop branch.
+<img src="https://patchbot.sagemath.org/svg/ApplyFailed" width=48> *ApplyFailed* The branch could not be applied. This can be caused by conflicts with other branches or dependencies. Try rebase your branch on the latest develop branch.
 
-![](https://patchbot.sagemath.org/svg/BuildFailed, width=48) *BuildFailed* The branch can be applied, but sage failed to build, due to errors in the code. Check the code.
+<img src="https://patchbot.sagemath.org/svg/BuildFailed" width=48> *BuildFailed* The branch can be applied, but sage failed to build, due to errors in the code. Check the code.
 
-![](https://patchbot.sagemath.org/svg/TestsFailed, width=48) *TestsFailed* One or more tests did not succeed.
+<img src="https://patchbot.sagemath.org/svg/TestsFailed" width=48> *TestsFailed* One or more tests did not succeed.
 
-![](https://patchbot.sagemath.org/svg/PluginFailed, width=48) *PluginFailed* Tests have been successfully done, but plugins have found some problems.
+<img src="https://patchbot.sagemath.org/svg/PluginFailed" width=48> *PluginFailed* Tests have been successfully done, but plugins have found some problems.
 
-![](https://patchbot.sagemath.org/svg/PluginOnlyFailed, width=48) *PluginOnlyFailed* Plugin have found some problems. Tests have not been made.
+<img src="https://patchbot.sagemath.org/svg/PluginOnlyFailed" width=48> *PluginOnlyFailed* Plugin have found some problems. Tests have not been made.
 
-![](https://patchbot.sagemath.org/svg/PluginOnly, width=48) *PluginOnly* Plugins have found no problem. Tests have not been made.
+<img src="https://patchbot.sagemath.org/svg/PluginOnly" width=48> *PluginOnly* Plugins have found no problem. Tests have not been made.
 
-![](https://patchbot.sagemath.org/svg/NoPatch, width=48) *NoPatch* No branch has been uploaded to Trac so far. The patchbot has nothing to do.
+<img src="https://patchbot.sagemath.org/svg/NoPatch" width=48> *NoPatch* No branch has been uploaded to Trac so far. The patchbot has nothing to do.
 
-![](https://patchbot.sagemath.org/svg/Spkg, width=48) *Spkg* This is related to an spkg. The patchbot will only check the spkg installation.
+<img src="https://patchbot.sagemath.org/svg/Spkg" width=48> *Spkg* This is related to an spkg. The patchbot will only check the spkg installation.
 
 ### Hints and tricks
 
@@ -51,7 +51,7 @@ The color of the report page icon indicates the status of the ticket. See the re
 
 It is safer to run the patchbot in an unused sage install.
 
-[This is the Trac macro *span* that was inherited from the migration](https://trac.sagemath.org/wiki/WikiMacros#span-macro) called with arguments (style=background:
+[This is the Trac macro *span* that was inherited from the migration](https://trac.sagemath.org/wiki/WikiMacros#span-macro) called with arguments (style=background: 
 
 or using PyPI:
 
@@ -64,7 +64,7 @@ Dependencies: shell commands *git*; *tar*; *wget*
 
 [This is the Trac macro *span* that was inherited from the migration](https://trac.sagemath.org/wiki/WikiMacros#span-macro) called with arguments (style=background:
 
-You can instead register [here](owners).
+You can instead register [[here\|patchbot-owners]].
 
 ## Installing optional packages
 
@@ -262,4 +262,4 @@ Instead of the default platform, `ubuntu-focal-standard`, you can select any pla
 
 It will run for 6 hours, then exit. You can run multiple workflows simultaneously.
 
-See also [[#33253](https://trac.sagemath.org/ticket/33253)](https://trac.sagemath.org/ticket/33253).
+See also [#33253](https://trac.sagemath.org/ticket/33253).
