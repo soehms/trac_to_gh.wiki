@@ -70,11 +70,11 @@ Please mark which services still need to find a new home, with the system requir
   * contact: no real organisation yet, go to sage-devel
   * url: https://git.sagemath.org https://trac.sagemath.org
 
-## GitHub organization for SageMath
+## [[GitHub]] organization for [[SageMath]]
   * url: https://github.com/sagemath
   * admin: schilly, vbraun
 
-## GitLab organization for SageMath
+## [[GitLab]] organization for [[SageMath]]
 
   * url: https://gitlab.com/sagemath
   * admin: embray, jrueth
@@ -91,7 +91,7 @@ Please mark which services still need to find a new home, with the system requir
 ## patchbot.sagemath.org
   * purpose: distribute and gathers automatic ticket testing on volunteer's machines
   * hosted at: [IRMA](https://irma.math.unistra.fr/), [Université de Strasbourg](http://www.unistra.fr)
-  * technology used: ubuntu, nginx, uwsgi, flask, mongodb, see [[patchbot\|patchbot]] for more details
+  * technology used: ubuntu, nginx, uwsgi, flask, mongodb, see [[patchbot]] for more details
   * application source code: https://github.com/sagemath/sage-patchbot
   * resources needed: Minimal CPU, RAM. ~50GB disk.
   * admin: chapoton, tmonteil

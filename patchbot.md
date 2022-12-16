@@ -251,7 +251,7 @@ Script `bin/run-patchbot`:
 LANG=C python3 -m sage_patchbot.patchbot --config=/local/sage-patchbot/config.json
 ```
 
-## Running the patchbot on GitHub Actions
+## Running the patchbot on [[GitHub]] Actions
 
 
 Go to https://github.com/sagemath/sage-patchbot, use the Fork button to create a fork in your account.

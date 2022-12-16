@@ -2,7 +2,7 @@
 
 Here are some links and information about distributing Sage.
 
-Related pages: [Sage wiki: days77/packaging](https://wiki.sagemath.org/days77/packaging), [[Infrastructure\|Infrastructure]]
+Related pages: [Sage wiki: days77/packaging](https://wiki.sagemath.org/days77/packaging), [[Infrastructure]]
 
 [This is the Trac macro *PageOutline* that was inherited from the migration](https://trac.sagemath.org/wiki/WikiMacros#PageOutline-macro)
 
@@ -74,13 +74,13 @@ As of 2022-08, outdated/broken and in search of new maintainers to fix [various 
 
 # Package managers
 
-This section is about SageMath packages in package managers, which can be
+This section is about [[SageMath]] packages in package managers, which can be
 related to particular Linux distributions, or macOS-specific (like Homebrew),
 or distribution-agnostic, or even OS-agnostic.
 
 See https://repology.org/project/sagemath/versions for an overview of package versions.
 
-  * general SageMath packaging mailing list:
+  * general [[SageMath]] packaging mailing list:
     [sage-packaging](https://groups.google.com/forum/#!forum/sage-packaging)
 
 ## Arch-linux
